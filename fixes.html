@@ -46,7 +46,7 @@
 
 <main id="main" class="wrap doc">
 <h1>Fixes &amp; what's next</h1>
-<p class="updated">Last updated 28 November 2026 &middot; 136 entries</p>
+<p class="updated">Last updated 28 November 2026 &middot; 142 entries</p>
 
 <p>If you report a problem, you should be able to see what happened to it. This page
 lists every issue I've fixed in the question bank, the bot and the payment flow &mdash;
@@ -82,6 +82,12 @@ length as the point.</p>
 <h3>2026</h3>
 <div class="table-scroll"><table>
 <tr><th>Date</th><th>Area</th><th>What changed</th><th>Status</th></tr>
+<tr><td>2026-11-28</td><td>Grand Tests</td><td>After a Grand Test, the review now shows where your time went: how long you spent on each question, your average, and the questions that took longest. Time on a break is not counted.</td><td>✅ fixed</td></tr>
+<tr><td>2026-11-28</td><td>Question bank</td><td>A recalled NEET-PG pharmacology question said aspirin causes stomach bleeding by "inhibition of thromboxane". Strictly, aspirin inhibits COX-1, which lowers thromboxane A2, so the question was reworded and now carries a note explaining the change. Thanks to a careful reader for pointing it out.</td><td>✅ fixed</td></tr>
+<tr><td>2026-11-28</td><td>Feedback</td><td>After you rate the bot 1 to 4 stars, it asks one optional question: what would make it 5 stars? Your answer comes straight to me, so a low rating can become a fix.</td><td>✅ fixed</td></tr>
+<tr><td>2026-11-27</td><td>Grand Tests</td><td>Grand Tests now run on two cards that change in place, like the exam hall screen: a question grid for the section (answered, not yet, marked for review) with that section's own clock, and the question card below. Move freely within a section, mark questions for review, change answers. A section locks when its time ends or when you finish it, and the next section opens. One bio break per paper, from the section card.</td><td>✅ fixed</td></tr>
+<tr><td>2026-11-27</td><td>Exam mode</td><td>Exam mode (5, 10, 25 or 50 questions) now sends each question as a Telegram poll with Telegram's own 60-second countdown and a Skip button, so the clock is smooth and keeps running even if the bot restarts. Picture questions show the picture right above the poll; very long questions keep the old buttons.</td><td>✅ fixed</td></tr>
+<tr><td>2026-11-27</td><td>Website</td><td>Previous year topics for all 19 subjects are now on the website, most-asked first: the key point to remember for each topic and a real past question with its answer. Search any topic from the home page.</td><td>✅ fixed</td></tr>
 <tr><td>2026-11-26</td><td>Progress</td><td>A short card at 100, 500 and 1,000 answers: how many days it took, your accuracy, your strongest subject and the one that needs work, with a button to practise it.</td><td>✅ fixed</td></tr>
 <tr><td>2026-11-24</td><td>Topics</td><td>Practise one topic was hard to find: it opened only with /topics or from Progress. It now has its own button, 🎯 Practise one topic ⭐, in 📚 Practice.</td><td>✅ fixed</td></tr>
 <tr><td>2026-11-21</td><td>Exam news</td><td>The exam news on this site missed NBEMS notices from 14 Nov, because the NBEMS website now blocks automated readers. It now also reads NMC's notices and Medical Dialogues' medical education news (shown with its own name), so the FMGE certificate dates and the NMC draft on the FMGL licence rule are listed.</td><td>✅ fixed</td></tr>
