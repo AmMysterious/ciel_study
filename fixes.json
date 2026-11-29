@@ -849,6 +849,12 @@
   }
  ],
  "planned": [
+    {
+      "status": "next",
+      "goal": "The study room",
+      "why": "Focus timers, shared study sprints and a live board, so you can study alongside other students. It is being tested privately before it opens.",
+      "when": "When testing is finished"
+    },
   {
    "status": "next",
    "goal": "A smaller main menu",
