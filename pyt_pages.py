@@ -101,8 +101,8 @@ def build(notes_file: Path) -> tuple[str, str]:
     stamp = f"{today.day} {today:%b %Y}"
     title = f"FMGE {subject} previous year topics (PYTs) with key points"
     desc = (f"All {n_topics} {subject} topics asked in FMGE, NEET-PG and INI-CET, most-asked first, each with the key "
-            f"point to remember and a real past question with its answer. {total:,} {subject} questions to practise "
-            f"free on Telegram.")
+            f"point to remember and a real past question with its answer. {total:,} {subject} questions in the "
+            f"Telegram bot, free to start.")
     url = f"{BASE}/pyt-{slug}.html"
 
     body, quiz, toc = [], [], []
@@ -138,7 +138,7 @@ def build(notes_file: Path) -> tuple[str, str]:
                                                 "answerExplanation": {"@type": "Comment",
                                                                       "text": note.get("why", "")}}})
             body.append(f'<a class="go" href="{BOT}?start={start_tag(tid)}" rel="noopener">'
-                        f'Practise {n:,} questions on this, free on Telegram &rarr;</a>')
+                        f'Start this topic free on Telegram &rarr;</a>')
             body.append('</article>')
         body.append('</section>')
     c.close()
@@ -176,11 +176,12 @@ def build(notes_file: Path) -> tuple[str, str]:
             f'<p class="fine">Badges: <span class="b b-must">Must-do</span> asked again and again · '
             f'<span class="b b-hy">High-yield</span> asked often · <span class="b b-rep">Repeated</span> the same '
             f'idea has come back in later papers. A question can belong to more than one topic, so the topic counts '
-            f'add up to more than {total:,}. Updated {stamp}, rebuilt from the question bank.</p>\n'
+            f'add up to more than {total:,}. Pick any topic to begin: your first 5 topic questions are free in the bot and count towards your daily free practice. '
+            f'Love it? A plan opens every topic in full. Updated {stamp}, rebuilt from the question bank.</p>\n'
             + (f'<nav class="toc" aria-label="Sections"><span>Jump to</span>{"".join(toc)}</nav>\n' if len(toc) > 1 else "")
             + "\n".join(body) +
             f'\n<p class="end"><a class="btn btn-primary" href="{BOT}?start=pyt_{slug}" rel="noopener">'
-            f'Practise {subject} free on Telegram</a></p>\n' + foot)
+            f'Start {subject} free on Telegram</a></p>\n' + foot)
     return f"pyt-{slug}.html", page
 
 
