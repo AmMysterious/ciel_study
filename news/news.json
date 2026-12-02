@@ -2,6 +2,46 @@
  "items": [
   {
    "exam": "NEET-PG",
+   "title": "PG counselling: Notice for Not Reported Candidates of Round-2",
+   "date": "2026-12-01",
+   "source": "MCC",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261201287329579.pdf",
+   "id": "17e56568bf9a",
+   "first_seen": "2026-12-02",
+   "posted": false
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "PG counselling: Notice reg Schedule of Round 3 of PG Counselling 2026",
+   "date": "2026-12-01",
+   "source": "MCC",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/20261201909147071.pdf",
+   "id": "e033dd6a3dee",
+   "first_seen": "2026-12-02",
+   "posted": false
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "PG counselling: NOTICE FOR ADDITION OF SEATS ROUND 3 PG 2026 01.12.2026",
+   "date": "2026-12-01",
+   "source": "MCC",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/2026120147610432.pdf",
+   "id": "fd5fce454b48",
+   "first_seen": "2026-12-02",
+   "posted": false
+  },
+  {
+   "exam": "FMGE",
+   "title": "Allocation of Compulsory Rotatory Medical Internship (CRMI) Slots for Foreign Medical Graduates (FMGs) – reg",
+   "date": "2026-12-01",
+   "source": "NMC",
+   "url": "https://nmc.org.in/whats-new/download/1892",
+   "id": "43341495dbe9",
+   "first_seen": "2026-12-02",
+   "posted": false
+  },
+  {
+   "exam": "NEET-PG",
    "title": "PG counselling: NEWLY ADDED SEATS ROUND 3 (MD/MS/DNB) – PG COUNSELLING 2026",
    "date": "2026-11-30",
    "source": "MCC",
@@ -759,75 +799,34 @@
    "id": "317cd6fc3592",
    "first_seen": "2026-11-08",
    "posted": true
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "Answer Key of NEET-PG 2025 shall be published shortly",
-   "date": "2025-08-21",
-   "source": "NBEMS",
-   "url": "https://www.natboard.edu.in/viewNotice.php?NBE=MFpvSS9RZzZmSk5ZM0RWVlRwaGVHdz09",
-   "id": "7ac090fd16c3",
-   "first_seen": "2026-11-08",
-   "posted": true
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "Result of NEET-PG 2025 declared",
-   "date": "2025-08-19",
-   "source": "NBEMS",
-   "url": "https://www.natboard.edu.in/viewNotice.php?NBE=WnNqeCtjTjRvM0kwODBNTXYwN1AvQT09",
-   "id": "b2fb4002350c",
-   "first_seen": "2026-11-08",
-   "posted": true
-  },
-  {
-   "exam": "FMGE",
-   "title": "Result of Foreign Medical Graduate Examination (FMGE) - June 2025 Declared",
-   "date": "2025-08-13",
-   "source": "NBEMS",
-   "url": "https://www.natboard.edu.in/viewNotice.php?NBE=R0trQ29BU05DTHJXRnhOMzBTc1M5Zz09",
-   "id": "8b7860d4c172",
-   "first_seen": "2026-11-08",
-   "posted": true
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "Test Day Advisory for NEET-PG 2025 applicants",
-   "date": "2025-08-01",
-   "source": "NBEMS",
-   "url": "https://www.natboard.edu.in/viewNotice.php?NBE=RjdJQnVpSHUvd0FQY0JTdmdkTXJBdz09",
-   "id": "5242d71f79e6",
-   "first_seen": "2026-11-08",
-   "posted": true
   }
  ],
  "sources": {
   "NBEMS": {
    "ok": false,
-   "at": "2026-12-01T11:19+05:30",
+   "at": "2026-12-02T08:10+05:30",
    "error": "403 Client Error: Forbidden for url: https://www.natboard.edu.in/deptnotice",
    "failing_since": "2026-11-14"
   },
   "AIIMS": {
    "ok": true,
-   "at": "2026-12-01T11:20+05:30",
+   "at": "2026-12-02T08:11+05:30",
    "found": 0
   },
   "MCC": {
    "ok": true,
-   "at": "2026-12-01T11:20+05:30",
+   "at": "2026-12-02T08:11+05:30",
    "found": 16
   },
   "NMC": {
    "ok": true,
-   "at": "2026-12-01T11:20+05:30",
+   "at": "2026-12-02T08:11+05:30",
    "found": 3
   },
   "Medical Dialogues": {
-   "ok": false,
-   "at": "2026-12-01T11:20+05:30",
-   "error": "400 Client Error: Bad Request for url: https://medicaldialogues.in/news/education/feed",
-   "failing_since": "2026-12-01"
+   "ok": true,
+   "at": "2026-12-02T08:11+05:30",
+   "found": 0
   }
  },
  "unconfirmed": [
@@ -934,7 +933,7 @@
    "date": "Mon, 30 Nov 2026 09:40:38 GMT"
   }
  ],
- "checked": "2026-12-01T11:20+05:30",
+ "checked": "2026-12-02T08:11+05:30",
  "seen": [
   "007bb1065d0e",
   "008510bc5ab6",
@@ -956,6 +955,7 @@
   "15acae7d488c",
   "174075c143c5",
   "174d985479bb",
+  "17e56568bf9a",
   "1b341756802b",
   "1b78fb3a42c2",
   "1c4aa9e28323",
@@ -1003,6 +1003,7 @@
   "414adbf4fba9",
   "415710feef36",
   "417cffd23eb2",
+  "43341495dbe9",
   "44218ef84e91",
   "44575d00036e",
   "449edb20d9e9",
@@ -1151,6 +1152,7 @@
   "dc49aba5dcae",
   "deed99c8c82a",
   "dfd746b60f17",
+  "e033dd6a3dee",
   "e0da2c3b1c63",
   "e31fb4e2fa80",
   "e367316536c7",
@@ -1173,6 +1175,8 @@
   "fb0b871c350a",
   "fbf95dbf91cb",
   "fd17d4cab788",
+  "fd5fce454b48",
   "ff3899943de1"
- ]
+ ],
+ "unconfirmed_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22NEET+PG%22+when%3A2d&hl=en-IN&gl=IN&ceid=IN%3Aen"
 }
