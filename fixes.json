@@ -3,6 +3,12 @@
  "fixes": [
   {
    "date": "2026-12-14",
+   "area": "Question bank",
+   "status": "fixed",
+   "what": "Two questions corrected from reports. An ankle X-ray was too small and washed out: it is now larger and clearer, with an arrow on the growth, and the wording says the right place. A FRAX question on fracture risk had an option that could also seem right, so the options are now written out in full. Both answers are unchanged."
+  },
+  {
+   "date": "2026-12-14",
    "area": "PYT videos",
    "status": "fixed",
    "what": "New PYT videos now come out on Thursdays at 10 AM. A live countdown sits in the study group's PYT Videos topic, and the link is posted there the moment the video is out."
