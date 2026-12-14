@@ -46,7 +46,7 @@
 
 <main id="main" class="wrap doc">
 <h1>Fixes &amp; what's next</h1>
-<p class="updated">Last updated 03 December 2026 &middot; 146 entries</p>
+<p class="updated">Last updated 14 December 2026 &middot; 156 entries</p>
 
 <p>If you report a problem, you should be able to see what happened to it. This page
 lists every issue I've fixed in the question bank, the bot and the payment flow &mdash;
@@ -67,9 +67,8 @@ including the ones that were my fault.</p>
 <div class="table-scroll"><table>
 <tr><th></th><th>Goal</th><th>Happens when</th></tr>
 <tr><td>⏭</td><td><b>The study room</b><br><span class="fine">Focus timers, shared study sprints and a live board, so you can study alongside other students. It is being tested privately before it opens.</span></td><td>When testing is finished</td></tr>
-<tr><td>⏭</td><td><b>A smaller main menu</b><br><span class="fine">The menu keyboard drops from three rows to two so it covers less of the screen, and a /menu command brings it back if Telegram ever hides it.</span></td><td>In the next bot update</td></tr>
 <tr><td>✅</td><td><b>Practise one topic at a time</b><br><span class="fine">On any paid plan: send /topics, pick a subject and a topic, must-do topics first. Topics in your Revise list are buttons too.</span></td><td>Done</td></tr>
-<tr><td>🟡</td><td><b>Always-on hosting, 24/7: live, load test next</b><br><span class="fine">Since mid-November the bot has run on a cloud server around the clock, with automatic backups and an outside uptime check, so it no longer depends on my laptop. What is not proven yet is how it behaves when very many students use it at the same moment, for example a busy Grand Test evening; that is the next thing to test. If it ever has to move for a while, nothing is lost: messages queue and payments are picked up automatically.</span></td><td>After a load test with many simultaneous users</td></tr>
+<tr><td>🟡</td><td><b>Always-on hosting, 24/7: live, load test next</b><br><span class="fine">Since mid-November the bot has run on a cloud server around the clock, with automatic backups and an outside uptime check, so it no longer depends on my laptop. A copy of the bot has been tested with 300 simulated students at once, and the slow spot it showed is fixed; the same test on the live server comes next. If it ever has to move for a while, nothing is lost: messages queue and payments are picked up automatically.</span></td><td>After a load test with many simultaneous users</td></tr>
 <tr><td>✅</td><td><b>Access unlocks by itself after you pay</b><br><span class="fine">You do not have to wait for me. The bot checks for your payment every few minutes and unlocks your access automatically. It is not instant, so it can take a few minutes.</span></td><td>Done</td></tr>
 <tr><td>⏭</td><td><b>Deeper NEET-PG and INI-CET coverage</b><br><span class="fine">Both are already in the bank and both keep growing. FMGE is the deepest today; the aim is for all three to feel equally complete.</span></td><td>Ongoing — questions are added every week</td></tr>
 <tr><td>🟡</td><td><b>Other medical entrance and service exams: UPSC CMS is open</b><br><span class="fine">UPSC CMS is live in its own bank with every official paper from 2016 to 2026 (2025 has no published key yet). University subject exams come next.</span></td><td>2025 is added once UPSC publishes its key</td></tr>
@@ -83,6 +82,16 @@ length as the point.</p>
 <h3>2026</h3>
 <div class="table-scroll"><table>
 <tr><th>Date</th><th>Area</th><th>What changed</th><th>Status</th></tr>
+<tr><td>2026-12-14</td><td>PYT videos</td><td>New PYT videos now come out on Thursdays at 10 AM. A live countdown sits in the study group's PYT Videos topic, and the link is posted there the moment the video is out.</td><td>✅ fixed</td></tr>
+<tr><td>2026-12-12</td><td>Daily goal</td><td>When you reach your daily goal, the bot now shows how many you got right and how many wrong that day.</td><td>✅ fixed</td></tr>
+<tr><td>2026-12-12</td><td>Grand Tests</td><td>The NEET-PG Grand Test now follows the 2026 pattern: 180 questions in 5 sections of 36, with 42 minutes for each section. It was still on the older 200-question pattern.</td><td>✅ fixed</td></tr>
+<tr><td>2026-12-12</td><td>Question bank</td><td>A NEET-PG heart failure drug question had a confusing picture: it was not clear which areas were marked. The picture has been redrawn with the two enzymes marked A and B. The answer is unchanged.</td><td>✅ fixed</td></tr>
+<tr><td>2026-12-12</td><td>Explanations</td><td>A few explanations hid only their last few words behind "More on this". Short ones now show in full.</td><td>✅ fixed</td></tr>
+<tr><td>2026-12-12</td><td>Study group</td><td>A new PYT Videos topic in the study group: every topic video in one place, with an index by subject.</td><td>✅ fixed</td></tr>
+<tr><td>2026-12-10</td><td>Challenge a friend</td><td>After the free check-up or a short exam, you can send a friend the exact same questions, 60 seconds each, and both see who won.</td><td>✅ fixed</td></tr>
+<tr><td>2026-12-10</td><td>Progress</td><td>A share card after a 7-day streak, 100 answers or a finished check-up: your days, accuracy, strongest subject and the one that needs work. It waits until an exam or Grand Test is over. The free check-up also has a progress bar now.</td><td>✅ fixed</td></tr>
+<tr><td>2026-12-10</td><td>Question bank</td><td>Two question reports closed. An infant mortality sum now shows its working as a proper fraction, with a note on the trap in the options, and a question about a patient's position during resuscitation now has its picture.</td><td>✅ fixed</td></tr>
+<tr><td>2026-12-07</td><td>Speed</td><td>The bot slowed down when many students answered at the same moment. In our own test with 100 students at once, a typical reply went from about 7 seconds to under half a second.</td><td>✅ fixed</td></tr>
 <tr><td>2026-12-03</td><td>Exam mode</td><td>Exam mode now times every question on our side, like the Grand Test: at the end you see your average time a question and your fastest and slowest, and the review shows how long you took on each one.</td><td>✅ fixed</td></tr>
 <tr><td>2026-12-03</td><td>Question bank</td><td>Three questions corrected from your reports: an MCV given in the wrong unit (now fL), "maniac" corrected to "manic", and a note on a neck picture saying which nerve the arrow points to.</td><td>✅ fixed</td></tr>
 <tr><td>2026-11-29</td><td>Invites</td><td>My Account has a new My friends button: the friends who joined with your invite (first names only) and whether each invite reward is unlocked yet.</td><td>✅ fixed</td></tr>

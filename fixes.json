@@ -1,10 +1,90 @@
 {
  "_comment": "Public log. PRIVACY RULE: never name a reporter, quote their message, or include a Telegram id. Show that reports get fixed, not who reported them. status: fixed | in progress | planned | wont fix. ⚠ Only list PLANNED items you actually intend to build, and never put a DATE on one — a missed date on a public page is a promise broken in writing.",
  "fixes": [
-    {"date": "2026-12-03", "area": "Exam mode", "status": "fixed", "what": "Exam mode now times every question on our side, like the Grand Test: at the end you see your average time a question and your fastest and slowest, and the review shows how long you took on each one."},
-    {"date": "2026-12-03", "area": "Question bank", "status": "fixed", "what": "Three questions corrected from your reports: an MCV given in the wrong unit (now fL), \"maniac\" corrected to \"manic\", and a note on a neck picture saying which nerve the arrow points to."},
-    {"date": "2026-11-29", "area": "Invites", "status": "fixed", "what": "My Account has a new My friends button: the friends who joined with your invite (first names only) and whether each invite reward is unlocked yet."},
-    {"date": "2026-11-29", "area": "Website", "status": "fixed", "what": "The topic pages on the website now open that topic in the bot: anyone can try a few of its past questions free, inside the daily free questions."},
+  {
+   "date": "2026-12-14",
+   "area": "PYT videos",
+   "status": "fixed",
+   "what": "New PYT videos now come out on Thursdays at 10 AM. A live countdown sits in the study group's PYT Videos topic, and the link is posted there the moment the video is out."
+  },
+  {
+   "date": "2026-12-12",
+   "area": "Daily goal",
+   "status": "fixed",
+   "what": "When you reach your daily goal, the bot now shows how many you got right and how many wrong that day."
+  },
+  {
+   "date": "2026-12-12",
+   "area": "Grand Tests",
+   "status": "fixed",
+   "what": "The NEET-PG Grand Test now follows the 2026 pattern: 180 questions in 5 sections of 36, with 42 minutes for each section. It was still on the older 200-question pattern."
+  },
+  {
+   "date": "2026-12-12",
+   "area": "Question bank",
+   "status": "fixed",
+   "what": "A NEET-PG heart failure drug question had a confusing picture: it was not clear which areas were marked. The picture has been redrawn with the two enzymes marked A and B. The answer is unchanged."
+  },
+  {
+   "date": "2026-12-12",
+   "area": "Explanations",
+   "status": "fixed",
+   "what": "A few explanations hid only their last few words behind \"More on this\". Short ones now show in full."
+  },
+  {
+   "date": "2026-12-12",
+   "area": "Study group",
+   "status": "fixed",
+   "what": "A new PYT Videos topic in the study group: every topic video in one place, with an index by subject."
+  },
+  {
+   "date": "2026-12-10",
+   "area": "Challenge a friend",
+   "status": "fixed",
+   "what": "After the free check-up or a short exam, you can send a friend the exact same questions, 60 seconds each, and both see who won."
+  },
+  {
+   "date": "2026-12-10",
+   "area": "Progress",
+   "status": "fixed",
+   "what": "A share card after a 7-day streak, 100 answers or a finished check-up: your days, accuracy, strongest subject and the one that needs work. It waits until an exam or Grand Test is over. The free check-up also has a progress bar now."
+  },
+  {
+   "date": "2026-12-10",
+   "area": "Question bank",
+   "status": "fixed",
+   "what": "Two question reports closed. An infant mortality sum now shows its working as a proper fraction, with a note on the trap in the options, and a question about a patient's position during resuscitation now has its picture."
+  },
+  {
+   "date": "2026-12-07",
+   "area": "Speed",
+   "status": "fixed",
+   "what": "The bot slowed down when many students answered at the same moment. In our own test with 100 students at once, a typical reply went from about 7 seconds to under half a second."
+  },
+  {
+   "date": "2026-12-03",
+   "area": "Exam mode",
+   "status": "fixed",
+   "what": "Exam mode now times every question on our side, like the Grand Test: at the end you see your average time a question and your fastest and slowest, and the review shows how long you took on each one."
+  },
+  {
+   "date": "2026-12-03",
+   "area": "Question bank",
+   "status": "fixed",
+   "what": "Three questions corrected from your reports: an MCV given in the wrong unit (now fL), \"maniac\" corrected to \"manic\", and a note on a neck picture saying which nerve the arrow points to."
+  },
+  {
+   "date": "2026-11-29",
+   "area": "Invites",
+   "status": "fixed",
+   "what": "My Account has a new My friends button: the friends who joined with your invite (first names only) and whether each invite reward is unlocked yet."
+  },
+  {
+   "date": "2026-11-29",
+   "area": "Website",
+   "status": "fixed",
+   "what": "The topic pages on the website now open that topic in the bot: anyone can try a few of its past questions free, inside the daily free questions."
+  },
   {
    "date": "2026-11-28",
    "area": "Grand Tests",
@@ -853,17 +933,11 @@
   }
  ],
  "planned": [
-    {
-      "status": "next",
-      "goal": "The study room",
-      "why": "Focus timers, shared study sprints and a live board, so you can study alongside other students. It is being tested privately before it opens.",
-      "when": "When testing is finished"
-    },
   {
    "status": "next",
-   "goal": "A smaller main menu",
-   "why": "The menu keyboard drops from three rows to two so it covers less of the screen, and a /menu command brings it back if Telegram ever hides it.",
-   "when": "In the next bot update"
+   "goal": "The study room",
+   "why": "Focus timers, shared study sprints and a live board, so you can study alongside other students. It is being tested privately before it opens.",
+   "when": "When testing is finished"
   },
   {
    "status": "done",
@@ -874,7 +948,7 @@
   {
    "status": "partial",
    "goal": "Always-on hosting, 24/7: live, load test next",
-   "why": "Since mid-November the bot has run on a cloud server around the clock, with automatic backups and an outside uptime check, so it no longer depends on my laptop. What is not proven yet is how it behaves when very many students use it at the same moment, for example a busy Grand Test evening; that is the next thing to test. If it ever has to move for a while, nothing is lost: messages queue and payments are picked up automatically.",
+   "why": "Since mid-November the bot has run on a cloud server around the clock, with automatic backups and an outside uptime check, so it no longer depends on my laptop. A copy of the bot has been tested with 300 simulated students at once, and the slow spot it showed is fixed; the same test on the live server comes next. If it ever has to move for a while, nothing is lost: messages queue and payments are picked up automatically.",
    "when": "After a load test with many simultaneous users"
   },
   {
