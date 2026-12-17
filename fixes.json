@@ -953,6 +953,12 @@
  "planned": [
   {
    "status": "next",
+   "goal": "Quiz Event: a subject test twice a week",
+   "why": "Every Wednesday and Sunday, 25 questions on one subject, the same for everyone, open 8 am to midnight. Free for everyone. The leaderboard goes up in the group after it closes, and the answers open in the bot. Subjects rotate in order of how much they count in the exam. Asked for by a student in the group.",
+   "when": "Being built now"
+  },
+  {
+   "status": "next",
    "goal": "The study room",
    "why": "Focus timers, shared study sprints and a live board, so you can study alongside other students. It is being tested privately before it opens.",
    "when": "When testing is finished"
