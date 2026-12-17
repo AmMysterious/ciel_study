@@ -54,6 +54,7 @@ PAGES = [
     ("faq.html",      "0.9", "monthly"),
     ("fmge-previous-year-questions.html", "0.8", "monthly"),
     ("exams.html",    "0.8", "monthly"),
+    ("notes.html",    "0.7", "monthly"),
     ("exam-fmge.html", "0.7", "monthly"),
     ("exam-neet-pg.html", "0.7", "monthly"),
     ("exam-ini-cet.html", "0.7", "monthly"),
@@ -407,6 +408,7 @@ than guessed at.
 - Public log of corrections: {BASE}/fixes.html
 - Contact: {BASE}/contact.html
 - Exams covered, with question counts: {BASE}/exams.html
+- Free revision notes (PDFs, posted in the Telegram group): {BASE}/notes.html
 - FMGE exam pattern and previous year questions: {BASE}/fmge-previous-year-questions.html
 
 ## Previous year topics, subject by subject
