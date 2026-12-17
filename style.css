@@ -707,6 +707,9 @@ ol.milestones li::before { top: 16px; }
   .site-head nav { order: 3; flex: 1 0 100%; flex-wrap: nowrap; overflow-x: auto;
     scrollbar-width: none; margin-inline: -16px; padding-inline: 12px; }
   .site-head nav::-webkit-scrollbar { display: none; }
+  /* 18 Dec: FAQs made it 7 links; tighter so all 7 fit a 360px phone without sliding. */
+  .site-head nav { gap: 1px; }
+  .site-head nav a { padding: 5px 6px; }
   .site-head .btn-sm { padding: 6px 14px; }
   /* Home page feature cards: one row you swipe, the next card always peeking. */
   section .grid-3 { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto;
