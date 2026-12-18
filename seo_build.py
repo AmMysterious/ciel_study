@@ -68,6 +68,9 @@ PAGES = [
 ]
 # 27 Nov 2026: one previous-year-topics page per subject (pyt_pages.py), rebuilt weekly from the bank
 PAGES += [(f.name, "0.8", "weekly") for f in sorted(HERE.glob("pyt-*.html"))]
+# 18 Dec 2026: the Crack MCQs guide (guide_pages.py) - hub + one page per lesson
+PAGES += [("crack-mcqs.html", "0.8", "weekly")]
+PAGES += [(f.name, "0.7", "monthly") for f in sorted(HERE.glob("crack-mcqs-*.html"))]
 
 # ⚠ THE ALLOW LIST IS DELIBERATE AND WORTH RE-READING BEFORE CHANGING IT.
 # These are the agents that read a page in order to ANSWER A QUESTION with it.
