@@ -31,6 +31,10 @@
 .notes .book .pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: .74rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; border: 1px solid var(--line); }
 .notes .book .pill-free { color: #4fb37a; border-color: color-mix(in srgb, #4fb37a 45%, transparent); }
 .notes .book .pill-paid { color: var(--amber); border-color: color-mix(in srgb, var(--amber) 45%, transparent); }
+.notes .mcqg .glist { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; margin: 0 0 12px; padding: 0; list-style: none; }
+.notes .mcqg .glist li { margin: 0; padding: 9px 12px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); font-size: .92rem; }
+.notes .mcqg .glist small { color: var(--amber); font-weight: 700; margin-right: 6px; }
+.notes .mcqg .glist a { color: var(--text); font-weight: 600; }
 .notes .book .desc { margin: 0; font-size: .92rem; color: var(--text-dim); }
 .notes .book .get { margin-top: auto; padding-top: 6px; }
 .notes .book .get .btn { width: 100%; text-align: center; }
@@ -53,7 +57,6 @@
       <a href="exams.html">Exams</a>
       <a href="fmge-previous-year-questions.html">Topics</a>
       <a href="notes.html" class="on">Notes</a>
-      <a href="crack-mcqs.html">Guide</a>
       <a href="pricing.html">Pricing</a>
       <a href="support.html">Help</a>
       <a href="faq.html">FAQs</a>
@@ -105,6 +108,14 @@ marks the points already asked in past exams, and ends each part with a night-be
 </ul>
 </section>
 
+<!-- 19 Dec 2026: the Crack MCQs guide lives here (Nawar). The list between the markers is written by guide_pages.py. -->
+<section aria-labelledby="mcq-guide" class="mcqg">
+<h2 id="mcq-guide">Free guide: how to crack MCQs</h2>
+<p>Notes give you the facts; this guide is how you turn them into marks. Short lessons on how to practise, review and answer, each shown on a real past question from FMGE, NEET-PG or INI-CET.</p>
+<!--GUIDE:list--><ul class="glist"><li><small>0</small><a href="crack-mcqs-why-more-mcqs-is-not-enough.html">Why doing more MCQs isn&#x27;t enough</a></li><li><small>1</small><a href="crack-mcqs-practise-like-the-real-exam.html">Practise like the real exam</a></li><li><small>2</small><a href="crack-mcqs-how-to-review-mcqs.html">The review loop, where the real learning happens</a></li><li><small>3</small><a href="crack-mcqs-revise-a-subject-without-forgetting.html">After each subject, so it doesn&#x27;t fade</a></li><li><small>4</small><a href="crack-mcqs-sleep-food-and-breaks.html">Rest and eat, or lose marks you already earned</a></li><li><small>5</small><a href="crack-mcqs-read-the-last-line-first.html">Read the last line first</a></li><li><small>6</small><a href="crack-mcqs-mcq-clue-words.html">The clue words that change the answer</a></li><li><small>7</small><a href="crack-mcqs-except-not-false-questions.html">EXCEPT / NOT / FALSE questions</a></li><li><small>8</small><a href="crack-mcqs-mcq-elimination-technique.html">Elimination, four options down to two</a></li></ul><!--/GUIDE-->
+<p><a class="btn btn-sm" href="crack-mcqs.html">See the whole guide &rarr;</a></p>
+</section>
+
 <h2>How it works</h2>
 <p class="how">The free notes are posted as PDFs in the Notes topic of the Ciel Study group on Telegram: tap <b>Get it on Telegram</b>
 and the post opens with the file. Spotted an error? Message <a href="https://t.me/AmMystiMystery" rel="noopener">@AmMystiMystery</a>
@@ -129,7 +140,6 @@ and it gets fixed. Practise the same topics as questions in the bot.</p>
       <a href="exams.html">Exams</a>
       <a href="fmge-previous-year-questions.html">FMGE PYQs</a>
       <a href="notes.html">Notes</a>
-      <a href="crack-mcqs.html">Guide</a>
       <a href="pricing.html">Pricing</a>
       <a href="support.html">Support</a>
       <a href="faq.html">FAQ</a>

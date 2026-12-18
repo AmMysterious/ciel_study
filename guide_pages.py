@@ -188,7 +188,7 @@ def shell_parts(title, desc, url, ld):
     head = re.sub(r'(<meta (?:property="og:description"|name="description") content=")[^"]*',
                   lambda m: m.group(1) + e(desc), head)
     top = shell[shell.index("</head>"):shell.index('<main id="main"')]
-    top = top.replace(' class="on">Topics<', '>Topics<').replace('href="crack-mcqs.html">Guide<', 'href="crack-mcqs.html" class="on">Guide<', 1)
+    top = top.replace(' class="on">Topics<', '>Topics<').replace('href="notes.html">Notes<', 'href="notes.html" class="on">Notes<', 1)
     foot = shell[shell.index("</main>"):]
     head += (STYLE + f'<!--SEO:start-->\n<link rel="canonical" href="{url}">\n<meta property="og:url" content="{url}">\n\n<!--SEO:end-->\n'
              + "\n".join('<script type="application/ld+json">\n' + json.dumps(x, ensure_ascii=False, indent=1)
@@ -210,8 +210,9 @@ def build_lesson(n, parsed, today):
            "about": ["FMGE", "NEET-PG", "INI-CET", "MCQ exam technique"], "mainEntityOfPage": url},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Ciel Study", "item": f"{BASE}/"},
-              {"@type": "ListItem", "position": 2, "name": "Crack MCQs", "item": f"{BASE}/{HUB}"},
-              {"@type": "ListItem", "position": 3, "name": short, "item": url}]}]
+              {"@type": "ListItem", "position": 2, "name": "Notes", "item": f"{BASE}/notes.html"},
+              {"@type": "ListItem", "position": 3, "name": "Crack MCQs", "item": f"{BASE}/{HUB}"},
+              {"@type": "ListItem", "position": 4, "name": short, "item": url}]}]
     if quiz:
         ld.append({"@context": "https://schema.org", "@type": "Quiz", "name": title,
                    "educationalLevel": "Medical licensing exam (FMGE, NEET-PG, INI-CET)", "hasPart": [quiz]})
@@ -224,7 +225,7 @@ def build_lesson(n, parsed, today):
            if k + 1 < len(keys) else f'<a href="{HUB}">All lessons &rarr;</a>')
     page = (head + top +
             f'<main id="main" class="wrap doc guide cm">\n'
-            f'<p class="crumb"><a href="{HUB}">Crack MCQs</a> &rsaquo; Lesson {n}</p>\n'
+            f'<p class="crumb"><a href="notes.html">Notes</a> &rsaquo; <a href="{HUB}">Crack MCQs</a> &rsaquo; Lesson {n}</p>\n'
             f'<p class="kicker">Crack MCQs · Lesson {n}</p>\n<h1>{e(short)}</h1>\n{body}\n'
             f'<div class="cta"><p>Practise it on real past questions: FMGE, NEET-PG and INI-CET, every answer '
             f'explained. Free to start, no sign-up.</p><a class="btn btn-primary" href="{BOT}?start=crack_{n}" '
@@ -249,7 +250,8 @@ def build_hub(parsed, today):
                for i, n in enumerate(sorted(LESSONS))]}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Ciel Study", "item": f"{BASE}/"},
-              {"@type": "ListItem", "position": 2, "name": "Crack MCQs", "item": url}]}]
+              {"@type": "ListItem", "position": 2, "name": "Notes", "item": f"{BASE}/notes.html"},
+              {"@type": "ListItem", "position": 3, "name": "Crack MCQs", "item": url}]}]
     head, top, foot = shell_parts(title, desc, url, ld)
 
     def item(n):
@@ -259,7 +261,7 @@ def build_hub(parsed, today):
     p2 = [n for n in sorted(LESSONS) if n > 4]
     page = (head + top +
             f'<main id="main" class="wrap doc guide cm">\n'
-            f'<p class="kicker">Free guide</p>\n<h1>How to crack FMGE and NEET-PG MCQs</h1>\n'
+            f'<p class="crumb"><a href="notes.html">Notes</a> &rsaquo; Crack MCQs</p>\n<p class="kicker">Free guide</p>\n<h1>How to crack FMGE and NEET-PG MCQs</h1>\n'
             f'<p>There are only two ways to get an MCQ right: you know the concept, or you eliminate the wrong '
             f'options until the right one is left. This guide trains both, one short lesson at a time. Every '
             f'technique is shown on a real past question from FMGE, NEET-PG or INI-CET.</p>\n'
@@ -290,6 +292,16 @@ def main():
             changed.append(name)
             if not CHECK:
                 f.write_text(page, encoding="utf-8", newline="\n")
+    # 19 Dec (Nawar): the guide is reached from the Notes page, not the menu - its lesson list, between markers
+    notes = HERE / "notes.html"
+    lst = ('<ul class="glist">' + "".join(f'<li><small>{n}</small><a href="{url_of(n)}">{e(parsed[n][0])}</a></li>'
+                                          for n in nums) + "</ul>")
+    h = notes.read_text(encoding="utf-8")
+    h2 = re.sub(r"<!--GUIDE:list-->.*?<!--/GUIDE-->", lambda _: f"<!--GUIDE:list-->{lst}<!--/GUIDE-->", h, flags=re.S)
+    if h2 != h:
+        changed.append(notes.name)
+        if not CHECK:
+            notes.write_text(h2, encoding="utf-8", newline="\n")
     bad = [n for n, p in pages if re.search(r"\bEd8\b|Marrow|PrepLadder|DAMS|Cerebellum", p)]
     if bad:
         sys.exit(f"STOP: a source / coaching name in {bad}")
