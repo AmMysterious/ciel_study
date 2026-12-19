@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "exam": "INI-CET",
+   "title": "Result of the 01st round of online seat allocation of INICET January 2027 session",
+   "date": "2026-12-19",
+   "source": "AIIMS",
+   "url": "https://www.aiimsexams.ac.in/",
+   "id": "f64c9c4c5454",
+   "first_seen": "2026-12-19",
+   "posted": false
+  },
+  {
    "exam": "FMGE",
    "title": "Andhra doctors' body urges DME to pay FMG interns stipend at par with Indian medical graduates, clear arrears",
    "date": "2026-12-18",
@@ -789,133 +799,129 @@
    "id": "69aa520a8c2e",
    "first_seen": "2026-11-08",
    "posted": true
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "PG counselling: Candidate User Guide – NEET PG Counselling 2026",
-   "date": "2026-10-12",
-   "source": "MCC",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610121388624358.pdf",
-   "id": "11d1c51fc69d",
-   "first_seen": "2026-11-08",
-   "posted": true
   }
  ],
  "sources": {
   "NBEMS": {
    "ok": false,
-   "at": "2026-12-18T15:10+05:30",
+   "at": "2026-12-19T17:45+05:30",
    "error": "403 Client Error: Forbidden for url: https://www.natboard.edu.in/deptnotice",
    "failing_since": "2026-11-14"
   },
   "AIIMS": {
    "ok": true,
-   "at": "2026-12-18T15:11+05:30",
-   "found": 0
+   "at": "2026-12-19T17:46+05:30",
+   "found": 1
   },
   "MCC": {
    "ok": true,
-   "at": "2026-12-18T15:11+05:30",
+   "at": "2026-12-19T17:46+05:30",
    "found": 16
   },
   "NMC": {
    "ok": true,
-   "at": "2026-12-18T15:11+05:30",
+   "at": "2026-12-19T17:46+05:30",
    "found": 5
   },
   "Medical Dialogues": {
    "ok": true,
-   "at": "2026-12-18T15:11+05:30",
-   "found": 8
+   "at": "2026-12-19T17:46+05:30",
+   "found": 7
   }
  },
  "unconfirmed": [
   {
    "exam": "FMGE",
-   "title": "NEET PG 2027 Exam Date: Expected Date, Registration, Admit Card, Result - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUmFUZWVLVU5OVmViN2tNMGxCaTdUUnVvMlpXd2FqTVpFMGpxSjFzYlN6dWY0ZEYwdkF3WDJkZnhwODNsaTJidW9ZWk1yWGY2bDlNdFdBVEtkaEQ1SzY5bndOOWdfU1JPTmlzR3RlbjE?oc=5",
-   "date": "Thu, 17 Dec 2026 01:56:00 GMT"
+   "title": "NEET PG 2026 Round 3 Counselling: MD, MS & DNB Branches Above 1 Lakh Rank - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkhHRmpGOG9xaGpxZEpkMlZRalR3eEJ4NFFCSG5TSkdVLTlIUHU0cE5WNENCVGFpOUFFdzFIUHB3dFl6dkFEU3ZXM1lqVVNoZGp6S3JOZFJ3clIxNHdFSnhhaE9CdjRhdzNsZXBLaGVuUWVXNlFIRjVHYy1xYTV4S0VvQUZqUHhLUW9Gc1V3RU9UclYtcmdGTTl0VEZfTEFLRTlOcFNrekp4cXV1NjFPUXlsQ1g?oc=5",
+   "date": "Thu, 17 Dec 2026 15:08:00 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "NEET PG 2026 Counselling: Will Admission Process Spill Over into 2027? Doctors Raise Concerns - Medical Dialogues",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRnhSNW5yckY1MFRhSUwteU9TaVNPM3Fodkc0eUJ3WS1ZYTFDc01aQzVrU0pPV0xDRWd1dlVfN1NaVlc0X21MLVVzWm1PVVVKSEh4aGJSOHNUQUItb3daZEZqQnBXcEE4bEJHc0ZNcTdBY1hIWV9EdFdxemJfcUx4TmNNUVdzZzY0Rk1tYkVhbHVSelJDUDZTUGtZS3lhZldLUzR0dV9XQlUyazd6OVJ5YlNMX3pHSjhFWVVaRmtlOXhrWE1WWHVORUxpNzBUU3pvdGY4aHAxcFU4OTNSWjZmdkU3TjZlWXhPWXpGeWdFSWtmQdIB9wFBVV95cUxQMmlRZnZrY0NDQTZQaFlpYU1BOVBmSEJ3VzBLaXJsMnlPTUhUamVFc3lTWTZZVGFRUm9VQ0tzZzZDa0VoRnlnOHVOV2Fqd1UwNDY0SEg3WXd4YnRPajRuenBveVRCTmVOSGVxSDhwWVF0R3J6ODVkOWN6VE9pSS1ESmZOaUducExnckotel9jUTZmMVpzUXJWTGw0dEhFNzhUeTNTcldFelpWQ09nVzJKTUJWZVZRTWdERHdHTFBpcDdRTktGc0ZvN1UwSFFGTGxkRzRHMjdsSmV6b3lUWE1rZS1MSXhZWGRTQTNwVk1lYl9QY05iYTBJ?oc=5",
-   "date": "Thu, 17 Dec 2026 09:20:32 GMT"
+   "title": "NEET PG 2026 Counselling Delay: Doctors demand legally binding calendar to end admission chaos - Education Times",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNUxSMk9Nb1NQTVgwSmVkaU1KR3ZJMjhaR25zbm5vcHZ1YjI3bkIwVlhEZmF2Z1c4aEQ4Y1IyZ1VubE1DbjJaWnI0ZS1ad1E2dV80ZzladXJROWpEOFJLZHdfdzdRWm5xeTJNeFB0dXNEbDFVWkRxUGZIUXVhOU9MSnFoMU9udlMxd1JFVUwyd0N3bFU5a1RVUkY1eE81ZXBOcGZsa1p4YXBaM0ZHaVdlanZlSHI5UHNySVdBeHNyQlhMQnU4cXNZUFBWUGtJRVVnazZnSHFHeG9jMzd6UnduS2xRXzhNN2ttQ2tv0gHwAUFVX3lxTE04SGItQmR3OU9XUC10dm02UFlpdU9MUWFKeEotRmcybFVDTGI0OFo1eXdHVmpzWnpYYmw5bG1VbVFJWXU1VWxRZ2tNLThCcW5FQ1BDb0s4MG1oZVFPaVlGVkxzdThaU0hYV0FWeUlYTnUwaWN4XzJGVUZfYzRSOUg1ZmhSRkxLczVlLU81U2Y4dWlkWEh0a1pWODZmRjBFZXNTd1RObk0yTmlsZlBBQm4wMEZqRm0wbkxnRUtxMmdldGlQTnZHd1RFRzFJMEc4U1I1cFRGWUNFQWdINTBFUTVuZk5qQVU0ZWZwMVlLdVctbg?oc=5",
+   "date": "Fri, 18 Dec 2026 13:39:00 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "NEET PG Counselling 2026: Round 3 Choice Filling (Re-Opened), Seat Allotment Result - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WZUphRkM0QllDMFJoNEFjaEE2QndpbzVHZXUzbkZKRExSSTVPZGg2VTg5ODN4WVVsRjNKOVBTV0F2LU5JdmQ4M2xkZERCNDVjbGIxMTd3bmpEM1p3UGRmcnZCSGk3aFJabDNHTg?oc=5",
-   "date": "Thu, 17 Dec 2026 03:13:00 GMT"
+   "title": "NEET PG 2026 Round 3 Counselling: MD, MS Branches Between 50k to 75k Rank - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUDJDMVdIdmJhWVB4cEE3VmMxVERsUXdxWEEyNFZ1NTZCZE9EbEprMHZFaUwwX2lyd2JJR3Q0REdnTnBJSXZKNDI4SHc5ZWhsNUpBU0hFdE9NNHkxamRPYVFldDIzNnhxSWxGMjJFSlRBWkpteHRYdFZUSWt4UEdMbTlGVW5sTnhHY2p4SWdIRFppeDlubW1tamxxbmxZR3VzNmNUcjhDSkVpSVQxeXZtN2Nn?oc=5",
+   "date": "Fri, 18 Dec 2026 11:47:00 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "NEET PG 2027 Exam Date: Expected Date, Registration, Admit Card, Result - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUmFUZWVLVU5OVmViN2tNMGxCaTdUUnVvMlpXd2FqTVpFMGpxSjFzYlN6dWY0ZEYwdkF3WDJkZnhwODNsaTJidW9ZWk1yWGY2bDlNdFdBVEtkaEQ1SzY5bndOOWdfU1JPTmlzR3RlbjE?oc=5",
-   "date": "Thu, 17 Dec 2026 01:56:00 GMT"
+   "title": "Supreme Court Dismisses Miscellaneous Application for Further Reduction in NEET PG Cut-Off Percentile — No Merit Found. The court found no manifest arbitrariness in the decision-making process regarding the percentile reduction for NEET PG admissions - Lawtext",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15MDgyNDhuTmdGaEhfdlJpUHZCMTFTME1YcG5IbTlVeDhYTXFiOXhQUlZGenJ3UDRQZ0tzVXdieU1Pdm42dmFvS2l5ak1IUU1EQ0RxNjQ2Rk00d1ZnbzlBbkJ1VEROUQ?oc=5",
+   "date": "Fri, 18 Dec 2026 05:45:12 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "NEET 2027 Exam Date: Expected Date, Registration, Application Form Fill Up Date - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85RDRvVko2Njc4aTNScjdkUmx0cHVLMXQzTzVWb0V6Z2JvdmNjSEdhczJLQW5Kd3VXNTRUZU4tLVFKRlE3c29qUHpINXp0YnExeDEzZy1xSlFWZkI4eGZKUXNRSnJNak5VbUtTXw?oc=5",
-   "date": "Thu, 17 Dec 2026 13:02:14 GMT"
+   "title": "NEET PG 2026 Counselling Round 3: DNB Branches Between 50K-75K Rank - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX2FNWVlzUy1OeDJJOU01ODdUb0h5S3MtSWxXNUJMVncwYTVZcVFlRnROSEVhQ1R0cDZWRkY3bF9WVUFoY2JsZDhnZlpZT0RWQmJLNG9ONVJOVGFjNVQ3OXAway1iSUI4VFBpbk85QnZYVVk0eWZLVW5NYmtmUUJaMm1yb3JLYzNlaEpkY0RtMVVUVjhqYlE?oc=5",
+   "date": "Fri, 18 Dec 2026 09:05:00 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "CUET PG 2027 Application Form Date: NTA Releases Pre-Registration Advisory; Check Expected Date - Shiksha.com",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb3VfTVUyZ1N1eDZYZEhLX20xM21MNXU2RjdCT3Q5RHpmQ0Q3MlpHNm9DSkxMbnFLVXo5RkxnQ0M5M0tvcU9Fd3Q3VDllNDZWQTVEbDVjZERPd3JNc3VMQXJuUVZoMTVjTlJENDRZcmNJc2M3UFpzRWE1ODZXM1U1cVlRemNicFJPTkFMcTJxT2R3d0FrdWs5c05kQkZLcDNVSGJsTXR2QUFFaGg0ZUJGRHdkMUxER1hMVG50b3NxRVd1SlhLYlZoeGEyODRpWXBVYkZ2X1RSeWgzTkw3?oc=5",
-   "date": "Thu, 17 Dec 2026 11:26:43 GMT"
+   "title": "CLAT 2027 result declared, check UG and PG scorecards and other details - Education Times",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV2Q5NW5QVXZoNEZiYXQtREItTEFqbGVfekI1a0cxZ0g0MXc3dG9mUWVBRXpUMDFMdWZrWHMxTXZ3U2ZoYXZUclNmdlh2cWtsMUVsd1ZUcXZZRFFhamtZUklTVlJXMmVsa0pSZWNHMnFENzdHWm5XZ2hBNnZ1TWtlQVZvQjNrUTlNeFNVcDBWdkpwN1dybjRZWWdBclpUSkppaTRqa1dvMl8zOUpnUzhqeHJvbHBBWUg0LVQ4U3VWOWJ1d1gwQVFWajNIQ27SAdIBQVVfeXFMT2VRcC1UdV9qWVNNOUNPZmZBM0dLanlfN0hWUkhMU3F3QW9Bb0k0NWd4UU1TUGhsMlRUNVl5NnplSGFvbm1lVElja0NzSG5NTTVCMHluQ1ZpbXVONUxPNlFzZzJ0LTdtcExNdWxBM2RLRGZXcEhNMzZrYjlCQmlUaG9pcy1NMXUyaWVac3BFQlNRellOaWFVNzZCSVNlVzJmV1dPUmtzcEhnMTdoNTBnWTRINVBxby1XX2UxTXZDeEdkd3lFMEVwQ3NxSHFIdWgxb1JR?oc=5",
+   "date": "Fri, 18 Dec 2026 10:51:00 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "Bihar NEET Special Stray Round 2 Seat Allotment Result 2026 Out @bceceboard.bihar.gov.in; Check UGMAC Ranks - Shiksha.com",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbE4xcVNsMGdlNTgzQkQ3VlBCcnM4LUhSd3FMSVJkYk9PRHZucXdPRExUQ2JqNG1hRTQwSUVMQTVpZ3ZDWjZ0M1d5U1ZZLVBKOWo5c1F3eV93VHVRcVFGTzBTNXJQZ0dDTF9nTXU1MlVOR0VUZ2lySnpXZzQ3YXluWXhIZHFCVnc4UklnNTgwaTdFTDB4dTQ2UXp4UVd0WUdFNFdQdGV4Mm1wWWdoMllJRE5wRGxVNHRwalJkcFVzVzdFMlo5cHMxdy1uU1h4X0tJWUhfN05pMkJabGVwYWQzbk5MYmJwNXEtaHQ3LV9EdGo3N29JTC1rU3BYS1RjeXhVQ3JV?oc=5",
-   "date": "Thu, 17 Dec 2026 10:29:29 GMT"
+   "title": "INI CET Counselling January 2027 Round 1 Seat Allotment Result Live: PDF Link OUT Today at aiimsexams.ac.in - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVRPTlNBUDJIN1pNWVRDbi1lOHB0VlBmYTNtdVktaU9WV1lldnkzc0l3UnNvT1FTVXBEZTdHM2RYcndxZ1BZX2hYSFh3RVlfX05DRmNUbXMzazZ4eEI2NjIxaDdRQVZaNkVKYkZCVlNfZDZjdEVMeC1ibVA1dGZwRjdGaWdleWRHOGtzaXBPLWJFazBZaWhtWEhQMm9HdlBJak5N?oc=5",
+   "date": "Sat, 19 Dec 2026 09:16:00 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "TN NEET Special Stray Round 2 Allotment 2026 Out: MBBS GQ, MQ Lists Released; Reporting Till December 19 - Aakash",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdnFHWUNHQzRZbzJUekd3dlJPN3BfZmk5bGJsS1VDaDBYV1FsRUFqazJJWWVOaUtQRVdqNk1ycy1HNHZtVXNCSXdGV2hCRXFOd0F0WldBOWItUW93UmVnWXVqUWFoWUx1cnBUTmlWOTdhMy1hNVlsbkh6eDNneUFvQk9wTDBQX2lFNERremxFOTBaWnkzM2R4aQ?oc=5",
-   "date": "Thu, 17 Dec 2026 12:14:07 GMT"
+   "title": "NEET PG 2026 Round 3 Counselling: MD, MS & DNB Branches Above 1 Lakh Rank - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkhHRmpGOG9xaGpxZEpkMlZRalR3eEJ4NFFCSG5TSkdVLTlIUHU0cE5WNENCVGFpOUFFdzFIUHB3dFl6dkFEU3ZXM1lqVVNoZGp6S3JOZFJ3clIxNHdFSnhhaE9CdjRhdzNsZXBLaGVuUWVXNlFIRjVHYy1xYTV4S0VvQUZqUHhLUW9Gc1V3RU9UclYtcmdGTTl0VEZfTEFLRTlOcFNrekp4cXV1NjFPUXlsQ1g?oc=5",
+   "date": "Thu, 17 Dec 2026 15:08:00 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "NEET UG Second Stray Round Result 2026 Out: MCC Allots 275 MBBS Seats, Joining Till December 19 - Aakash",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmNxM2wzbzRfeUdlUzdpbE9rYjM2eWZSVEQxTFphY19tX0h2dEljRktOcGRtbmEtcVNHdHRIMmRHcm5xVnEzejlHaS1faExGYVo0WDJVMWE1QnNzOWZ1QXpNeVNmaEtkTVJHZkppVU94dHEyVlQ2VG0wd2VnY2NNSDJESUQ1VWZ0MHdXQjJFTks?oc=5",
-   "date": "Thu, 17 Dec 2026 10:37:17 GMT"
+   "title": "CUET PG 2027 Registration: NTA issues Aadhaar and DigiLocker Advisory, Check documents to update before applying - Education Times",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQ1NfajE5bklsY29xMWNCQXFpaDlSekxacjFyZmxLVGNyUkJ0YUxwMjNKT0lSblkyallhdnVlcUF2eDR6aXNpWHVYTzNFTnQ5cmN1RmdieFBaV0pTbGUtNDdlaVRYM3N5aE03S1ROc2Z2aUswdmM5LW51QmxoMm9CTW9qMktwYlUzN2I0QWxWMFpYblh2cnk2bFQyR0FJVGlMeHFLVUhxZzlMbjE4WmsybzFvYTdNSi16ZWRFb1l5cGw0XzVGOW9mamVXMU94QUlnaWVjSjVPeWRNa3ZhczZlZEdlRTBoRlFTQ09jZmJNT2RsanMzMWxXUUtsTE1hQ2R4WVHSAYcCQVVfeXFMT0F5NTVmdFJlUVpoejYtU3J1VW5jdlJ3am1GbVZEbXpKbUVvQkhWWmQtbGxGbUxEM19sUzNLcWhKWmk1anNGRWVuMnRINXZBWXN1TzZiMlhmS1JKV2ZtSXlENmN1XzVZM2NWa1RtR0lPT2pXQ0NfQ19wb1ltb1pyUThlWjNSV3ljcURHNzM4U25LYTRGYk41QjByS3kxV0twTEZIMUZURXR5ZWE5LVFOZUQxMUYtMVk0NDJlc3F6NU9VdWc2cjVhbmdzMDN1UE92M0dvanJtanR1SGhUNFJaYS00Tzd4YS00eGV4YmJrekxZZnpRcGZKV2JJRXRNcXd1WWhrakdBbzA?oc=5",
+   "date": "Fri, 18 Dec 2026 18:43:45 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "CUET PG 2027 Registration: Aadhaar Card, Category Certificate & UDID Card Update Guidelines - PW",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OSVd1Z3QwOHdnbFdPQzVMMkpPb3JnSWttQzRUcTRhVDgzVHJWTkNZclA1MTdGbk9IV1JzWDlIODZnTjhrbThHUW1Yb2dna2NPSk9lV094Ul9oQmhaODl6c0ZiSGkwMzRpa002dE81VnU5MS11c01N?oc=5",
-   "date": "Wed, 16 Dec 2026 14:16:29 GMT"
+   "title": "Karnataka PG AYUSH 2026 Round 3 Provisional Seat Allotment Results Declared, Final Allotment Soon at cetonline.karnataka.gov.in - Jagran Josh",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZkRVM0MtMldmR3Zya0hjZkp4SkxMMjVzVTBQN2ljcGdUMU1lTDdzYmk1Y0N3QkNtVno2VlhlVE5kb1U0bTdRTVNQc3lKbXFxLUhBMWZvUUo0NmFhcV9HUVB6MjliWC1MS0VPWXRpc1RqZkp5b1FFWXBoYVNSQ1pzNk5aYjFiVk53M2p2SXRQOWNfcWpNWTJ0Q3dQMkdsdnZMLWVPTmE5dGRPYzI2SDlMQkNpOTdtSllnaW1jM2ZmblhJUm84ZG1qS2EyZF9wUGdFeV9PNjU0ZUdEeThfZUJKUzBOQWgzem5mSGJ5d1ZoOG10Z2VX0gH7AUFVX3lxTFBLTXA1RzRZUkxicjZLbW9DTDRFNzBCRlBQb0dkUXk2bG9ZZ3Y2U1Z2YXJRNnlLbG5wOS0zNzdhQUR6WXpRdkE0ZmtaRHZ0a0drOGNsNWJKQ1REVUxKQ0dyaU9WZVZ0cnduRVE4bVd6eGVJeE5qSmpLQkpUeC1Uay1qUzB4ZnZMYnlpV0tJUWc0YWpaWmd5WVlyLW5wMi1zNWNnUTBSRkFlZE1Xc2lkQUczM3h5Y1lteFg1U0p2M1AtVGV2X1pxUDQ2ZFJLa2I3a0hiQmRWZUxUQzhmMFRZVlFfRkZqZ0p2b29QNDhyOFQ5a01KNDB5a0JucmZJ?oc=5",
+   "date": "Fri, 18 Dec 2026 00:56:17 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "AP NEET UG 2026 Second Stray Round Seat Allotment Result Released - Aakash",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0F2dnJDTHlybjNaZ1R6R29sNUl0WDA4TU4za2ZKSVlIWVloZnVIRUxTektZd1ZBc0NnRndDc0FLVVNENjI4VUpJbkJPY1FKd3FHaEFyaVpEZm5Rb1p4Nk42cXhmSFlVZ0lKWUJBRTJGNmNjSUdmZHhjeURHSUlLX0hiSVJNTXp3R2VPQ0hjeUtmUzZDNkNTbkpuMHVnWlQ2NnZ6dDhqOG5IUzlxaHc?oc=5",
-   "date": "Wed, 16 Dec 2026 10:42:58 GMT"
+   "title": "CLAT 2027 Final Answer Key Released: Download UG & PG PDF at consortiumofnlus.ac.in; Link Here - Jagran Josh",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdW9QT2VmSVhUMUtQaG9wSkRlQUlUcVN5N1lnSFJIYjlxSUVhVm1fdWhic2RQWHpHRVFNY25mR2ttb21oZTZwMks2eF9xMXg1V0Ztb2l4SW5ya2ZJS0hVb21EdlFLbFhHYkl2dEhpLVpfTWJ5WjdyV3A1VzNNbTd6THBmazdHMUpDRVpkWEJkNmtuRTNBVzZsTVo0Mk1VaVp4X2dpV2xsNnJEc1VJaGFUb2Y2N0VCaFNmQ1NNeGxzTjVfbElHOUtENTM0NDA0YWNXbTVxR9IB1AFBVV95cUxOdW9QT2VmSVhUMUtQaG9wSkRlQUlUcVN5N1lnSFJIYjlxSUVhVm1fdWhic2RQWHpHRVFNY25mR2ttb21oZTZwMks2eF9xMXg1V0Ztb2l4SW5ya2ZJS0hVb21EdlFLbFhHYkl2dEhpLVpfTWJ5WjdyV3A1VzNNbTd6THBmazdHMUpDRVpkWEJkNmtuRTNBVzZsTVo0Mk1VaVp4X2dpV2xsNnJEc1VJaGFUb2Y2N0VCaFNmQ1NNeGxzTjVfbElHOUtENTM0NDA0YWNXbTVxRw?oc=5",
+   "date": "Fri, 18 Dec 2026 09:37:12 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "Maharashtra NEET Admission 2026: Counselling, Stray Vacancy Round 3 Seat Allotment Result OUT - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55VGJnaHZHU2huNzlFR192Sk1XMEx4WF9ueGZ5ZEdFeHFGU2s0cDNhQjVjY1F0eXhhSDlVUlBGb1Q4UzF3OGFXZXFhVG9PY1ZVWUhEODlXUEhSYVA3SHlyUjREclV5TDdUTWE0d20yU25wb3lqRHc?oc=5",
-   "date": "Wed, 16 Dec 2026 10:17:00 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "Karnataka UG NEET 2026 Second Stray Vacancy Final Allotment Result Out, 26 Seats Still Vacant - Jagran Josh",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM0hwVHZNaEdvc2xSYjJaNFRLcjVtMUQ3R3djbTBKcXZoMWEtaVhvVFZUWnAwWF9aT0tlMXFVM2h2QnpsRE53OVhNZXVsYVpYMHJCNkpLNDhvQXRPZVB6R3VjY3dsdENNbzFyeVRBS2RwWTFYQXEtaEQ3Q0IzSjhjajBmQ1dIY0JEOEk3RC1iVEpsX3p3d2VZQWxneDZGUWlKTXh4TWtZZXhpR0NBeXJoWEJmRHAtSlFmRVFXang1TkdVVnhLZUxhSWt0ZC1sQThuanfSAdIBQVVfeXFMTzNIcFR2TWhHb3NsUmIyWjRUS3I1bTFEN0d3Y20wSnF2aDFhLWlYb1RWVFpwMFhfWk9LZTFxVTNodkJ6bEROdzlYTWV1bGFaWDByQjZKSzQ4b0F0T2VQekd1Y2N3bHRDTW8xcnlUQUtkcFkxWEFxLWhEN0NCM0o4Y2owZkNXSGNCRDhJN0QtYlRKbF96d3dlWUFsZ3g2RlFpSk14eE1rWWV4aUdDQXlyaFhCZkRwLUpRZkVRV2p4NU5HVVZ4S2VMYUlrdGQtbEE4bmp3?oc=5",
-   "date": "Thu, 17 Dec 2026 02:07:43 GMT"
+   "title": "Maharashtra NEET UG Counselling 2026: Stray Vacancy Round 3 Seat Allotment Result OUT - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yVDdMSl9MOTMtZjAyWlRaRmZzajB1bXFtN2wzRUxidV9RT200QVpNSnNuNDZJam9kcGxMQm1pRmF5ZmltOUo2X2FuNndmekE3dk1VZGZfeUJ5MkRQUDBsa0dZekRjeEtHVEFyVlZ2TG8wZEhkdlFGQw?oc=5",
+   "date": "Thu, 17 Dec 2026 13:29:00 GMT"
   },
   {
    "exam": "INI-CET",
-   "title": "NEET PG Counselling 2026: Round 3 Choice Filling (Re-Opened), Seat Allotment Result - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WZUphRkM0QllDMFJoNEFjaEE2QndpbzVHZXUzbkZKRExSSTVPZGg2VTg5ODN4WVVsRjNKOVBTV0F2LU5JdmQ4M2xkZERCNDVjbGIxMTd3bmpEM1p3UGRmcnZCSGk3aFJabDNHTg?oc=5",
-   "date": "Thu, 17 Dec 2026 03:13:00 GMT"
+   "title": "AP DSC exam date 2026 revised: CBT starts December 26, 2026, window till January 13, 2027; hall ticket, exam pattern and 2,721 posts - Education Times",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUl9SU2tpdGI2T2lua1p3YzlXSG1ydHo5VXVXUzJfc21nQUp2SHZ4LTZNWXlkREY2eG5sWXhnSkJia0VESmFaVFZKQlNVNjJFdjFTWEMydGRNaFBxRV9JLUNjem8tNGVGanU0bTB5a1U5bC1sazJOVGlmMnJVX2xvTEpSbkVPbkVySEkyWFBLRWRoMUtwdGV5Mjkwc2lEWW1PUHdacVRqY051OFNyRExPdjJOb3ZvSHhsbTVWUHp1a3Uxc0JGUnE2NmEwNnlzaVZGTzc1azNvMkZtRjZ0UUVLam14cWtiUEhTLW9KNGlHMXE1d3M3U0xUSm5vcGcxM1lGdFFkdzBDamdyTU05QVFpSU5UalM0Z9IBmwJBVV95cUxOU0FTWGxzZUVEZUJnYWxZYW9oQThXb2pIZ0ZwY3lST3lFeWE3RXdDb3VQd2g4YlB2dGRZeE5ad1lWRmRqelhQRFpjQXV6TXhSSEdpUWV6bVZtb1c5MXhuY1doSl9NZm5zVkktN2N0dXJVVVUyMFd4UkZ3Yi1RdkJLcnNScnF6bldjYVhJSHNicU5qQmE3VE9UdmZvLVc2TzlpdmFyMVpReVpDMVMwOFdZTW54aUZuT05qT1J1Xy1TTG9LUUVYcHJoakZXOFNFMU0yZTBKUXhIYUpMWXVBYS1sb0ZuOFZnTW82NlVzcWxscE9oNDFCME1uUXMyM0JhZDBSU2EyeFZzMjVQWEtqMUwtXy1wZEhFd3hCVnln?oc=5",
+   "date": "Sat, 19 Dec 2026 10:37:00 GMT"
+  },
+  {
+   "exam": "INI-CET",
+   "title": "UGC NET December 2026: NTA Releases December 21 Schedule, Rajasthani Re-exam Included - KollegeApply News",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONTJOUmwwZlY3a3RTNkRCd3FiRXdTaENrRERBcUdrbFppZVFnOHpKREdUMDFJcjZJc2R5MmVXNS1fN3BCd0FmLTZkSXFTeTJoSXNjeHRETl9BR2dRV21BcHlDVThWTFhUX082M185S1lYVDJpSHFCTVdUY3VpNWhvb2N4aHhfZmhqQmZKaW5vc2diWWNWanV3c2Vvbl9CSV96YjdadW9JcUhVOWdRNXVOZVRBTmZFendTMDdIcUM2Z2FFa3c?oc=5",
+   "date": "Sat, 19 Dec 2026 10:28:00 GMT"
+  },
+  {
+   "exam": "INI-CET",
+   "title": "KVS NVS PGT Computer Science Final Result 2026: Download PDF Here - KollegeApply News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWFNYW5WMHR3aVVKQ0x6N05qckhaOGJFbTNzQk9Mb0VPekhYMDBCbEhYTjhnOFJoeUx2S19aYVF3Z3ByYm5pbDdtbUdvTUk5NDY4WUoyX3dvak5TRDZYUk5wNUVWcGh6UC1sMGVUOHUtQlpGMmhOeXBDS1kwcC16OXlxU3B2cWhyRkY0c0E0RmhtUXBHaWpmdmk5SjBvNUJuMmR4ZG5n?oc=5",
+   "date": "Sat, 19 Dec 2026 08:03:47 GMT"
   }
  ],
- "checked": "2026-12-18T15:11+05:30",
+ "checked": "2026-12-19T17:46+05:30",
  "seen": [
   "003766efa3e1",
   "007bb1065d0e",
@@ -1182,6 +1188,7 @@
   "f5cd77c4cd72",
   "f625fc1d1a8b",
   "f627e992399d",
+  "f64c9c4c5454",
   "f6cf174445f4",
   "f7be0ff3f09f",
   "f9742d25cae2",
