@@ -5,6 +5,12 @@
    "date": "2026-12-20",
    "area": "Question bank",
    "status": "fixed",
+   "what": "The right answer used to sit at A or B too often. In 2,082 questions two options have changed places, so A, B, C and D now come up equally often. The questions, the options and the right answers are the same. Three questions that could not be answered as written were also completed: one did not say where a swelling was, and two mentioned a picture that was missing."
+  },
+  {
+   "date": "2026-12-20",
+   "area": "Question bank",
+   "status": "fixed",
    "what": "2,120 more previous-year questions added: 1,592 FMGE (2017 to 2025), 376 INI-CET (2023 to 2025) and 152 NEET-PG (2022 to 2025). Each has its exam and year, a checked answer and a written explanation. Pictures that were not clear enough were replaced with clean ones."
   },
   {
