@@ -55,6 +55,9 @@ LESSONS = {
     8: ("mcq-elimination-technique", "MCQ elimination technique: four options down to two",
         "You won't know every answer, and you don't need to. How to cut four options to two and let one clue "
         "decide, on a real FMGE forensic medicine question."),
+    9: ("clinical-case-questions", "How to solve clinical case MCQs: age, sex, setting, timing",
+        "Long clinical cases give the answer away early. Read age, sex, setting and timing first, worked step "
+        "by step on a real FMGE 2021 paediatrics question."),
 }
 KEYCAP = re.compile(r"^([0-9])\ufe0f?\u20e3\s*")
 OPT = re.compile(r"^([A-D])\.\s+(.*)")
