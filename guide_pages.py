@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""guide_pages.py - the "Crack MCQs" guide on the website: one hub page + one page per lesson.  0.1.0
+"""guide_pages.py - the "Crack MCQs" guide on the website: one hub page + one page per lesson.  0.2.0
 
 18 Dec 2026 (Nawar: "incorporate this guide ... and optimise so it picks up on the internet"; he chose
 website + bot, hub + one page per lesson). The lessons are the Telegram group posts in
@@ -12,10 +12,11 @@ shows its real past question with the answer behind a tap, and links on to the n
 
 A lesson goes public only when it has an entry in LESSONS below (title + description written by the lead),
 so a draft sitting in the folder is never published by accident.
+A picture question (20 Dec): NN_*.png beside NN_*.txt is shown under the stem; its alt text goes in PICS.
 Public-text rules: no source names (never "Ed8", no coaching names), no counts of payers or money.
 """
 from __future__ import annotations
-import datetime, html, json, re, sys
+import datetime, html, json, re, shutil, struct, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -58,7 +59,15 @@ LESSONS = {
     9: ("clinical-case-questions", "How to solve clinical case MCQs: age, sex, setting, timing",
         "Long clinical cases give the answer away early. Read age, sex, setting and timing first, worked step "
         "by step on a real FMGE 2021 paediatrics question."),
+    10: ("image-based-questions", "How to answer image-based MCQs in FMGE and NEET-PG",
+         "Look at the picture before the options. A five-step way to read any X-ray, slide or ECG in the exam, "
+         "worked on a real FMGE 2025 hip X-ray question."),
+    11: ("two-answers-look-right", "Two MCQ options look right? How to pick the best answer",
+         "Stuck between two options that are both true? Next step vs best test, what comes first, which is more "
+         "specific, on a real FMGE stroke question."),
 }
+# lesson -> alt text of its picture. The alt says what the picture is, never what the answer is.
+PICS = {10: "X-ray of the pelvis and both hips from the front, with an R marker on the patient's right side"}
 KEYCAP = re.compile(r"^([0-9])\ufe0f?\u20e3\s*")
 OPT = re.compile(r"^([A-D])\.\s+(.*)")
 
@@ -66,6 +75,14 @@ OPT = re.compile(r"^([A-D])\.\s+(.*)")
 def lesson_file(n):
     hits = sorted(SRC.glob(f"{n:02d}_*.txt"))
     return hits[0] if hits else None
+
+
+def pic_src(n):
+    return lesson_file(n).with_suffix(".png")
+
+
+def pic_name(n):
+    return f"crack-mcqs-{LESSONS[n][0]}.png"
 
 
 def url_of(n):
@@ -132,9 +149,13 @@ def parse(n: int):
                 j += 1
                 if a:
                     key = a.group(1); break
+            fig = ""
+            if pic_src(n).exists():
+                w, h = struct.unpack(">II", pic_src(n).read_bytes()[16:24])     # PNG header
+                fig = f'<img class="fig" src="{pic_name(n)}" alt="{e(PICS[n])}" width="{w}" height="{h}">'
             label = f"A real past question ({e(exam.group(1))})" if exam else "A real past question"
             lis = "".join(f'<li data-k="{k}"><b>{k}.</b> {e(t)}</li>' for k, t in opts)
-            body.append(f'<section class="pq"><h2>{label}</h2><p class="stem">{e(stem)}</p>'
+            body.append(f'<section class="pq"><h2>{label}</h2><p class="stem">{e(stem)}</p>{fig}'
                         f'<ol class="opts">{lis}</ol><details><summary>Show the answer and how to get there</summary>'
                         + "".join(block_html(r) for r in reveal) + "</details></section>")
             if key:
@@ -164,6 +185,7 @@ STYLE = """<style>
 .cm .pq { margin: 18px 0; padding: 14px 16px; border: 1px solid var(--line); border-left: 3px solid var(--amber); border-radius: var(--radius-sm); background: var(--surface); }
 .cm .pq h2 { margin: 0 0 8px; font-size: 1rem; }
 .cm .stem { color: var(--text); margin: 0 0 8px; }
+.cm .fig { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 0 12px; border-radius: var(--radius-sm); }
 .cm .opts { list-style: none; margin: 0 0 10px; padding: 0; }
 .cm .opts li { margin: 0 0 4px; }
 .cm .pq details summary { cursor: pointer; font-weight: 700; color: var(--text); }
@@ -295,6 +317,12 @@ def main():
             changed.append(name)
             if not CHECK:
                 f.write_text(page, encoding="utf-8", newline="\n")
+    for n in nums:
+        src, dst = pic_src(n), HERE / pic_name(n)
+        if src.exists() and (not dst.exists() or dst.read_bytes() != src.read_bytes()):
+            changed.append(dst.name)
+            if not CHECK:
+                shutil.copyfile(src, dst)
     # 19 Dec (Nawar): the guide is reached from the Notes page, not the menu - its lesson list, between markers
     notes = HERE / "notes.html"
     lst = ('<ul class="glist">' + "".join(f'<li><small>{n}</small><a href="{url_of(n)}">{e(parsed[n][0])}</a></li>'
