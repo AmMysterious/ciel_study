@@ -178,7 +178,10 @@ def counts() -> dict:
     c.close()
     # Round DOWN for copy. Rounding up would overstate, which is the whole
     # failure mode this script exists to prevent.
-    d["round"] = f"{d['servable'] // 100 * 100:,}+"
+    # 20 Dec 2026, Nawar: the home page shows the WHOLE bank, UPSC CMS included (it names all four exams);
+    # exams.html carries the split. "servable" stays the three-exam count for text that names only those three.
+    total = sum(d["exam_" + k] for k in ("fmge", "neetpg", "inicet", "cms"))
+    d["round"] = f"{total // 100 * 100:,}+"
     d["free_per_day"] = free_per_day()
     return d
 
