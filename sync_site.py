@@ -427,14 +427,16 @@ def render_support() -> list[str]:
     ⚠ NO AMOUNT IS SUGGESTED ANYWHERE. A default of "₹500" turns a gift into a
     price, and the moment it reads as a price a contributor reasonably expects
     something back — which is the one thing this page promises not to give.
-    Razorpay's own page collects whatever the payer chooses.
+    The bot asks the giver to type the amount (21 Dec 2026), so nothing is pre-filled there either.
     """
     url = donate_url()
     if url:
         # The button sits inside a .cta-band that already carries the heading
         # and the "any amount, once" line, so this is only the button.
-        block = ('<a class="btn btn-primary" href="{u}" rel="noopener">'
-                 '❤️ Contribute through Razorpay</a>').format(u=_esc(url))
+        # 21 Dec 2026: through the bot, so the giver is known and can be thanked (Nawar). Still no amount suggested:
+        # the bot asks the giver to type it.
+        block = ('<a class="btn btn-primary" href="https://t.me/Ciel_Study_bot?start=support" rel="noopener">'
+                 '❤️ Contribute in the bot</a>')
     else:
         # ⚠ The honest empty state. Publishing a dead button to look finished
         # is how a user loses money or trust; saying "not open yet" costs
