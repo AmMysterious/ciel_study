@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""guide_pages.py - the "Crack MCQs" guide on the website: one hub page + one page per lesson.  0.2.0
+"""guide_pages.py - the "Crack MCQs" guide on the website: one hub page + one page per lesson.  0.2.1
 
 18 Dec 2026 (Nawar: "incorporate this guide ... and optimise so it picks up on the internet"; he chose
 website + bot, hub + one page per lesson). The lessons are the Telegram group posts in
@@ -65,6 +65,12 @@ LESSONS = {
     11: ("two-answers-look-right", "Two MCQ options look right? How to pick the best answer",
          "Stuck between two options that are both true? Next step vs best test, what comes first, which is more "
          "specific, on a real FMGE stroke question."),
+    12: ("guess-or-skip-negative-marking", "Guess or skip? Negative marking in FMGE, NEET-PG and INI-CET",
+         "FMGE has no negative marking, NEET-PG cuts 1 and INI-CET cuts a third. When a guess is worth it in each "
+         "exam, worked on a real NEET-PG 2021 question."),
+    13: ("time-management-in-the-exam", "Time management in FMGE, NEET-PG and INI-CET: seconds per question",
+         "How many seconds you really get per question in each exam, how to run a timed section, and how to finish a "
+         "long FMGE question in seconds."),
 }
 # lesson -> alt text of its picture. The alt says what the picture is, never what the answer is.
 PICS = {10: "X-ray of the pelvis and both hips from the front, with an R marker on the patient's right side"}
@@ -293,7 +299,7 @@ def build_hub(parsed, today):
             f'<h2 class="part">Part 1 · {PART1}</h2>\n<ol class="lessons">{"".join(item(n) for n in p1)}</ol>\n'
             + (f'<h2 class="part">Part 2 · {PART2}</h2>\n<ol class="lessons">{"".join(item(n) for n in p2)}</ol>\n'
                if p2 else "")
-            + f'<p class="fine">New lessons are added every few days. Updated {today.day} {today:%b %Y}.</p>\n'
+            + f'<p class="fine">All 14 lessons are here. Updated {today.day} {today:%b %Y}.</p>\n'
             f'<div class="cta"><p>Put each lesson to work on real past questions, with every answer explained. '
             f'Free to start on Telegram, no sign-up.</p><a class="btn btn-primary" href="{BOT}?start=crack_hub" '
             f'rel="noopener">Practise free on Telegram</a></div>\n' + foot)
