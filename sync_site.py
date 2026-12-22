@@ -181,6 +181,7 @@ def counts() -> dict:
     # 20 Dec 2026, Nawar: the home page shows the WHOLE bank, UPSC CMS included (it names all four exams);
     # exams.html carries the split. "servable" stays the three-exam count for text that names only those three.
     total = sum(d["exam_" + k] for k in ("fmge", "neetpg", "inicet", "cms"))
+    d["total"] = total      # 22 Dec 2026 (Nawar): one bank number everywhere - structured data, README and llms.txt too
     d["round"] = f"{total // 100 * 100:,}+"
     d["free_per_day"] = free_per_day()
     return d
@@ -219,7 +220,7 @@ def sync_stats(n: dict) -> list[str]:
     #   llms.txt in S59 — a machine-read number nobody opens the file to check.
     #   EXACT count here, like llms.txt: this is structured data, not prose.
     s = re.sub(r"Telegram\. [\d,]+ previous-year questions",
-               f"Telegram. {n['servable']:,} previous-year questions", s)
+               f"Telegram. {n['total']:,} previous-year questions", s)
     s = re.sub(r"across \d+ subjects\. Five questions",
                f"across {n['subjects']} subjects. Five questions", s)
     fpd = n.get("free_per_day")
@@ -237,8 +238,8 @@ def sync_stats(n: dict) -> list[str]:
     readme = HERE / "README.md"
     if readme.exists():
         rs = rold = readme.read_text(encoding="utf-8")
-        rs = re.sub(r"^[\d,]+\+ previous-year questions across \d+ subjects",
-                    f"{n['servable']:,}+ previous-year questions across {n['subjects']} subjects",
+        rs = re.sub(r"^[\d,]+\+? previous-year questions across \d+ subjects",
+                    f"{n['total']:,} previous-year questions across {n['subjects']} subjects",
                     rs, flags=re.M)
         rs = re.sub(r"[\d,]+ questions carry an attached figure, [\d,]+ are",
                     f"{n['figures']:,} questions carry an attached figure, {n['videos']:,} are", rs)
@@ -755,7 +756,7 @@ def sync_llms(n: dict) -> list[str]:
     s = old = p.read_text(encoding="utf-8")
     subs = [
         (re.compile(r"It serves [\d,]+ previous-year"),
-         f"It serves {n['servable']:,} previous-year"),
+         f"It serves {n['total']:,} previous-year"),
         (re.compile(r"questions across \d+ subjects"),
          f"questions across {n['subjects']} subjects"),
         (re.compile(r"and [\d,]+ of them include a clinical image"),

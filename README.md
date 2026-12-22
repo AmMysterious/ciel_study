@@ -1,13 +1,13 @@
 # Ciel Study — policy site
 
-The public policy pages for **Ciel Study**, a previous-year question bank for FMGE, NEET-PG
-and INI-CET aspirants, delivered through Telegram as [@Ciel_Study_bot](https://t.me/Ciel_Study_bot).
+The public policy pages for **Ciel Study**, a previous-year question bank for FMGE, NEET-PG,
+INI-CET and UPSC CMS aspirants, delivered through Telegram as [@Ciel_Study_bot](https://t.me/Ciel_Study_bot).
 
 **Live at:** https://ammysterious.github.io/ciel_study/
 
 ## What the bot actually is
 
-15,311+ previous-year questions across 19 subjects, every one with a hand-checked answer key
+17,530 previous-year questions across 19 subjects, every one with a hand-checked answer key
 and a written explanation — not auto-generated, each independently re-solved and confirmed
 against the stored key before it ships. 2,549 questions carry an attached figure, 75 are
 video-based. Features: Tutor mode, timed Exam Mode with full-length Grand Tests built to the
