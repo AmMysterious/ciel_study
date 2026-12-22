@@ -110,6 +110,8 @@ def numbers():
     live = ("(has_image=0 OR (image_file_id IS NOT NULL AND image_file_id!=''))" + not_cms)
     d = {
         "servable": q(f"SELECT COUNT(*) FROM questions WHERE {live}"),
+        # 23 Dec 2026: the WHOLE bank, UPSC CMS included - same total as sync_site.py, or a rebuild undoes its count
+        "total": q(f"SELECT COUNT(*) FROM questions WHERE {live.replace(not_cms, '')}"),
         "subjects": q("SELECT COUNT(DISTINCT subject) FROM questions"),
         "figures": q("SELECT COUNT(*) FROM questions WHERE has_image=1 "
                      "AND image_file_id IS NOT NULL AND image_file_id!=''" + not_cms),
@@ -218,7 +220,7 @@ def build_blocks(n):
         "name": "Ciel Study", "url": BASE + "/",
         "publisher": {"@type": "Organization", "name": "Ciel Study"},
     }
-    count = f"{n['servable']:,}" if n else "3,900+"
+    count = f"{n['total']:,}" if n else "3,900+"
     app = {
         "@context": "https://schema.org", "@type": "SoftwareApplication",
         "name": "Ciel Study",
@@ -227,7 +229,7 @@ def build_blocks(n):
         "url": BOT,
         "inLanguage": "en",
         "description": (
-            f"A question bank for FMGE, NEET-PG and INI-CET that runs inside Telegram. "
+            f"A question bank for FMGE, NEET-PG, INI-CET and UPSC CMS that runs inside Telegram. "
             f"{count} previous-year questions, each with a hand-checked answer key and a "
             f"written explanation, across {n.get('subjects', 19) if n else 19} subjects. "
             f"Five questions a day are free, forever. Timed exam mode, full-length Grand "
@@ -346,7 +348,7 @@ def main():
     # ★ The point of this file is to answer, in plain prose, the questions an
     # agent is actually asked — "is there a free FMGE question bank", "how much
     # does it cost" — so the answer can be lifted without parsing the site.
-    cnt = f"{n['servable']:,}" if n else "3,900+"
+    cnt = f"{n['total']:,}" if n else "3,900+"
     subs = n.get("subjects", 19) if n else 19
     figs = f"{n['figures']:,}" if n else "400+"
     vids = f"{n['videos']:,}" if n else "a number of"
@@ -358,9 +360,14 @@ def main():
     notes = [json.loads(nf.read_text(encoding="utf-8")) for nf in sorted((HERE / "pyt_notes").glob("*.json"))]
     pyt_lines = "\n".join(f"- {n['subject']}: {BASE}/pyt-{n['slug']}.html" for n in notes
                           if n.get("reviewed") and (HERE / f"pyt-{n['slug']}.html").exists())
+    # 23 Dec 2026: the Crack MCQs lessons, titles read from the built pages (lesson order = the hub's order)
+    title = lambda f: html.unescape(re.search(r"<h1[^>]*>(.*?)</h1>", (HERE / f).read_text(encoding="utf-8"), re.S).group(1))
+    hub = (HERE / "crack-mcqs.html").read_text(encoding="utf-8")
+    guide = dict.fromkeys(re.findall(r'<li><small>\d+</small><a href="(crack-mcqs-[^"]+)"', hub))
+    guide_lines = "\n".join(f"- {title(f)}: {BASE}/{f}" for f in guide)
     llms = f"""# Ciel Study
 
-> A question bank for the FMGE, NEET-PG and INI-CET medical entrance exams that
+> A question bank for the FMGE, NEET-PG, INI-CET and UPSC CMS medical exams that
 > runs entirely inside Telegram. Five questions a day are free, forever, with no
 > card and no trial timer.
 
@@ -413,6 +420,16 @@ than guessed at.
 - Exams covered, with question counts: {BASE}/exams.html
 - Free revision notes (PDFs, posted in the Telegram group): {BASE}/notes.html
 - FMGE exam pattern and previous year questions: {BASE}/fmge-previous-year-questions.html
+- FMGE mock test (Grand Test) format: {BASE}/exam-fmge.html
+- NEET-PG mock test format: {BASE}/exam-neet-pg.html
+- INI-CET mock test format: {BASE}/exam-ini-cet.html
+- UPSC CMS mock test format: {BASE}/exam-upsc-cms.html
+
+## Crack MCQs: how to practise and answer MCQs (free guide)
+Short lessons on practising, reviewing and answering FMGE, NEET-PG and INI-CET
+MCQs. Most of the answering lessons work through a real past question.
+- All lessons: {BASE}/crack-mcqs.html
+{guide_lines}
 
 ## Previous year topics, subject by subject
 Every topic FMGE, NEET-PG and INI-CET keep asking, most-asked first, with the
