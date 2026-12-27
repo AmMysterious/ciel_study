@@ -941,3 +941,20 @@ h2[id], section[id] { scroll-margin-top: 80px; }
 .pyt .topic[id] { scroll-margin-top: 84px; }
 .pyt .topic:target { border-color: var(--amber); animation: topic-glow 1.6s ease-out 1; }
 @keyframes topic-glow { from { box-shadow: 0 0 0 6px rgba(245,197,66,.35); } to { box-shadow: 0 0 0 0 rgba(245,197,66,0); } }
+
+/* support page: ratings from the bot (27 Dec 2026) */
+.rate-box { display: flex; align-items: center; gap: 28px; padding: 18px 22px; margin: 14px 0 8px; max-width: 560px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.rate-avg { display: grid; justify-items: center; color: var(--text-dim); font-size: .85rem; white-space: nowrap; }
+.rate-avg strong { font-size: 2.5rem; line-height: 1.05; color: var(--text); }
+.stars { color: var(--amber); letter-spacing: 2px; }
+.doc .rate-bars { flex: 1; list-style: none; margin: 0; padding: 0; font-size: .82rem; color: var(--text-dim); }
+.doc .rate-bars li { display: grid; grid-template-columns: 30px 1fr 22px; gap: 10px; align-items: center; margin: 3px 0; }
+.rate-bars i { height: 7px; border-radius: 9px; background: var(--line); overflow: hidden; }
+.rate-bars b { display: block; height: 100%; background: var(--amber); }
+.rate-bars span:last-child { text-align: right; }
+.rate-quotes { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0 8px; }
+.rate-quotes blockquote { flex: 1 1 240px; max-width: 360px; margin: 0; padding: 14px 18px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius); }
+.rate-quotes p { margin: 4px 0 6px; }
+.rate-quotes cite { font-style: normal; font-size: .85rem; color: var(--text-dim); }
