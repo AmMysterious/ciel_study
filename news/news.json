@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "exam": "FMGE",
+   "title": "Medical Education Laws Amendment Bill 2026 introduced in Rajya Sabha, seeks to allow States to opt out of NEET, NExT exams",
+   "date": "2026-12-26",
+   "source": "Medical Dialogues",
+   "url": "https://medicaldialogues.in/news/education/medical-education-laws-amendment-bill-2026-introduced-in-rajya-sabha-seeks-to-allow-states-to-opt-out-of-neet-next-exams-186081",
+   "id": "d68c0c05fd58",
+   "first_seen": "2026-12-26",
+   "posted": false
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "PG counselling: Notice for Resignation dated 24.12.2026",
+   "date": "2026-12-24",
+   "source": "MCC",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/12/202612241553575771.pdf",
+   "id": "d001ea213257",
+   "first_seen": "2026-12-25",
+   "posted": false
+  },
+  {
+   "exam": "INI-CET",
+   "title": "JIPMER INI CET January 2027: Round 1 admission reporting to end on December 28, check details",
+   "date": "2026-12-24",
+   "source": "Medical Dialogues",
+   "url": "https://medicaldialogues.in/news/education/medical-admissions/jipmer-ini-cet-january-2027-round-1-admission-reporting-to-end-on-december-28-check-details-185944",
+   "id": "07d359cf5177",
+   "first_seen": "2026-12-25",
+   "posted": false
+  },
+  {
+   "exam": "INI-CET",
+   "title": "JIPMER INI CET January 2027 for MD, MS, MDS and 6-Year MCh Admissions-Know All Details Here",
+   "date": "2026-12-24",
+   "source": "Medical Dialogues",
+   "url": "https://medicaldialogues.in/news/education/medical-admissions/jipmer-ini-cet-january-2027-for-md-ms-mds-and-6-year-mch-admissions-know-all-details-here-185943",
+   "id": "ddda70ab6ff4",
+   "first_seen": "2026-12-25",
+   "posted": false
+  },
+  {
+   "exam": "INI-CET",
+   "title": "1,650 seats notified in AIIMS INI CET January 2027 Seat Matrix",
+   "date": "2026-12-24",
+   "source": "Medical Dialogues",
+   "url": "https://medicaldialogues.in/news/education/medical-admissions/1650-seats-notified-in-aiims-ini-cet-january-2027-seat-matrix-185928",
+   "id": "45e5cb6986e8",
+   "first_seen": "2026-12-24",
+   "posted": false
+  },
+  {
+   "exam": "FMGE",
+   "title": "MBBS abroad: FMGs cannot claim local quota status for NEET PG admissions- Andhra Pradesh HC",
+   "date": "2026-12-23",
+   "source": "Medical Dialogues",
+   "url": "https://medicaldialogues.in/news/education/mbbs-abroad-fmgs-cannot-claim-local-quota-status-for-neet-pg-admissions-andhra-pradesh-hc-185829",
+   "id": "b4e1b60279e1",
+   "first_seen": "2026-12-23",
+   "posted": false
+  },
+  {
    "exam": "INI-CET",
    "title": "Rajasthan Opens Resignation Window for INI CET allotted candidates, details",
    "date": "2026-12-22",
@@ -739,219 +799,159 @@
    "id": "6b454aad3476",
    "first_seen": "2026-11-08",
    "posted": true
-  },
-  {
-   "exam": "FMGE",
-   "title": "FMGE October 2026: Extension of the last date to submit Deficient Documents & Images in Application",
-   "date": "2026-10-22",
-   "source": "NBEMS",
-   "url": "https://www.natboard.edu.in/viewNotice.php?NBE=T253Y0J6RGVIZ1NvMm9OeFJ4bFNEQT09",
-   "id": "dc49aba5dcae",
-   "first_seen": "2026-11-08",
-   "posted": true
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "PG counselling: NRI LIST OF ELIGIBLE CANDIDATES FOR PG ROUND -1 (2026-27) dated 21.10.2026",
-   "date": "2026-10-21",
-   "source": "MCC",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/20261021538234864.pdf",
-   "id": "008510bc5ab6",
-   "first_seen": "2026-11-08",
-   "posted": true
-  },
-  {
-   "exam": "FMGE",
-   "title": "FMGE October 2026: Test City Allocation and Final Opportunity to submit Deficient Documents & Images in Application",
-   "date": "2026-10-19",
-   "source": "NBEMS",
-   "url": "https://www.natboard.edu.in/viewNotice.php?NBE=UWdnK2h6WXJPNnZRVDYwd3NhOEJHUT09",
-   "id": "9a6f6490d731",
-   "first_seen": "2026-11-08",
-   "posted": true
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "PG counselling: FINAL CENTRAL INTERNAL QUOTA SEATS MATRIX PG COUNSELLING 2026 (MD MS)",
-   "date": "2026-10-15",
-   "source": "MCC",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610151906520168.pdf",
-   "id": "174d985479bb",
-   "first_seen": "2026-11-08",
-   "posted": true
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "PG counselling: FINAL SEATS MATRIX DNB PG COUNSELLING 2026",
-   "date": "2026-10-15",
-   "source": "MCC",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/202610151482599908.pdf",
-   "id": "cece51952d5b",
-   "first_seen": "2026-11-08",
-   "posted": true
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "PG counselling: FINAL DEEMED SEATS MATRIX PG COUNSELLING 2026 (MD MS)",
-   "date": "2026-10-15",
-   "source": "MCC",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/10/20261015907178910.pdf",
-   "id": "8577284a6f74",
-   "first_seen": "2026-11-08",
-   "posted": true
   }
  ],
  "sources": {
   "NBEMS": {
    "ok": false,
-   "at": "2026-12-23T00:53+05:30",
+   "at": "2026-12-26T23:11+05:30",
    "error": "403 Client Error: Forbidden for url: https://www.natboard.edu.in/deptnotice",
    "failing_since": "2026-11-14"
   },
   "AIIMS": {
    "ok": true,
-   "at": "2026-12-23T00:54+05:30",
+   "at": "2026-12-26T23:12+05:30",
    "found": 0
   },
   "MCC": {
    "ok": true,
-   "at": "2026-12-23T00:54+05:30",
+   "at": "2026-12-26T23:12+05:30",
    "found": 16
   },
   "NMC": {
    "ok": true,
-   "at": "2026-12-23T00:54+05:30",
+   "at": "2026-12-26T23:12+05:30",
    "found": 5
   },
   "Medical Dialogues": {
    "ok": true,
-   "at": "2026-12-23T00:54+05:30",
+   "at": "2026-12-26T23:12+05:30",
    "found": 7
   }
  },
  "unconfirmed": [
   {
-   "exam": "FMGE",
-   "title": "FMGE 2027 Exam Date: Application Form, Admit Card, Result, Scorecard - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fVVJSZ0pBbVNnRUFxaVhpSlVqZXZtTFhfZEVoTVpFQlU0ZXQ2WkRBMnlkYXFKbHU5d3FCalpRZGRyR3dCeTBGOWZMWk12czNPS3IxUC1OUjIxc2pXTjAtbkQtQ3hpZ1Judm1weg?oc=5",
-   "date": "Mon, 21 Dec 2026 12:49:00 GMT"
-  },
-  {
-   "exam": "FMGE",
-   "title": "48 Foreign Medical Graduates allegedly used fake FMGE certificates to seek registration: Rajasthan... - Medical Dialogues",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZ0xRZE4wbFRDNnpGT0JDakFkOWtxLXBKeVlPdkFkRUZZNUdLNng2NmxDZWZUMmtPZEw0UVkwZzdXUk5SRWdsMDZQN1htdDBHMVBOdUFLY0ZZMWFtQXFvT014d0VHLWNKdDVxYm9sdXpmRG10U3QyeFM1RjFiQUlTY0pOTmY1MjJkc0FWa3dCMzhjYXJ1Qi1yRk9oclFyOHd2RjlKeXVQWUIwVHhJbU9HU0lMa2JkOERkZjBsdkNVemtONlh4cy1jNUw3bC1zZWRrODFfQVhEVlQ3aXNwUzVhYWIyOGZQcVhCT2lfYjlyU0toeUtlWkdkZGpIZjBpQdIBgwJBVV95cUxPZHV2YURub1AxX29Hd0lJUHVBZjBLUHByaXNwcEZ2aHJISk5rdV8zMlZZTVVpaWc1OGliamFGZWFoOFl0U0FNa3d6NTBLdmROUzFXY2VsXzlrTGt4czE2NHZ4OFd3cEV4RFFTcXlrZll4UGI4VjVyc1RRY2Z5WmFVdTRvWl9YNmpNZUVwYWVIakRaRm1BejZ3ODFqMExHRVdteFpPS1RNMGZwa1ZEV0oyUlNEMXVsLS0zMUotZS1OdkptaUV5NDVEV2w5UFFyUzJoNlRnNHk2UjRmbVhnWUlKUGJpRExKTjZ3eUpBTzRlYTlrMlRiQmJsTjdHeEtrTzRTUC1F?oc=5",
-   "date": "Mon, 21 Dec 2026 12:30:42 GMT"
-  },
-  {
-   "exam": "FMGE",
-   "title": "Doctor allegedly worked for 18 months at BMC-run Hospital without valid registration: Complaint - Medical Dialogues",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX3ZTR19IWGtDX3J1VjNzdXg0UWhDWW1nalByVVQzbERQZXBkemtBQUdhMktkamtyZXV0SjJOMm1DS01sTEkzdVVRRldrRFp3aHFING9HQXFKS1dQOVNBb3ZOYjJCNEpuRW5zNFQyOGt6c2NIVkRkX0JPSXRsQ3NaN2ZPSFFuWUNROTB5ck1tOXZocEZvTHNsY2RMZHp2eU1mVlRiUTdfUFE3bDlqRlBUcWE4SVR0eC15MVlrektiXzhaWUlnRmdjUGg1dTVRN1hSbHFvRHFSeV9Ea0s0Nzc4SzFxMNIB6AFBVV95cUxQcG5oNW1hVmpZcVNKZS1jRlpFTVlyNmZ3RW9sdTRrWHZaV2EzbkVrSW5heFgtOEZBS3FCalR4VUhmQklLbndlUkxoZk1GVy05bXVDRmw4ODE3RGlYREllTkJLQWtQZmszY29nWmdIUEsyVUdsM282ZzFVRy1KMjZuUFZBeExUeHJhVG4zLVlQWkZ3azhpOUtZZ1NuSTI3WXVLYmZhenhrNWxqbUpvUVJjcks2RWd1cXhZcElLT3ZrT2RGTXNqenFzVkRfajNPSlRxb0hoQzNMUXl2R0c5SEJkVzdwazBvc0hB?oc=5",
-   "date": "Mon, 21 Dec 2026 05:42:02 GMT"
-  },
-  {
-   "exam": "FMGE",
-   "title": "NEET PG 2027 Exam Date: Expected Date, Registration, Admit Card, Result - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUmFUZWVLVU5OVmViN2tNMGxCaTdUUnVvMlpXd2FqTVpFMGpxSjFzYlN6dWY0ZEYwdkF3WDJkZnhwODNsaTJidW9ZWk1yWGY2bDlNdFdBVEtkaEQ1SzY5bndOOWdfU1JPTmlzR3RlbjE?oc=5",
-   "date": "Sun, 20 Dec 2026 20:38:00 GMT"
-  },
-  {
-   "exam": "FMGE",
-   "title": "AIAPGET 2027 Exam: Dates, Application Form, Admit Card, Result - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sZ2JIc3lYNUtvUTZWZnRkNkpCbVV1cHVKLWp5Z2pZelg0Vy12VkdXZi1Rc3Byb1lGclV0RDBaczEyYmNJWGFlZ0hyVWVseGpGNzQ2Q0t2ZlIyRlY3ZEdEWHlJSzZUNXpfT1E?oc=5",
-   "date": "Mon, 21 Dec 2026 11:17:00 GMT"
+   "exam": "NEET-PG",
+   "title": "NEET PG 2026 Counselling: Centre to decide on qualifying percentile reduction as nearly 20,000 seats... - Medical Dialogues",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaGxmZGhSajZ6MXhYZ3ZtZ2tqUXVNZWdjM2liSmdsYXZyVF93cVRZTXcxSzYzQUxJSUJENDdNREtFQTlrbnh5VjhxRVpORVBrdkd1cWhYSllLYnd2bDFTLXhqMGpzZHJUT184by04aTI4TVlSTmZOZkt6ZDlqLUZDVlgxUWZuekZBRV9YSi03a0J0alBudnVVOGJSNXdsTjNteVlVc0kwc3FOeXhjcGcwT0g4V19CTkpzTUw2NXFuckllQ29wVEY5SWZBMS13aWJ1b3hfOVdQYmJmMkkzU1lsa3k5VE9jZWxULVRDa0k5N3YydGJxWk1OczdkTlZGZks3bkRvUmtaZ1cyVm5DclHSAZMCQVVfeXFMTzB4R2dnYkJ1akQ1RHBmdmhyT25yaHdNTVpQNVo0UE5QbXdKeVAxOGREdHh1bThiRWNIU3RZX1F6QWhMX3hKRU1vcnRWbEl5bTM4aHRXT1FsRWwxaFA1cXlvQ0M1UldRRThHdEZNMmhUVWcyS01jd2xOVS1ObHEwZzRzV1dzYVFnT3FVUDBSbG1TOFpWNVVPcHY5bFZuUlk2X2c2QjAySXEyTTNQZ1VCTWN5S2w0MG9idHFtYkM2RHFGQUdEazFneXdFTjI3cXV5cl9vYUxCSjZhTEswcUNzWk5EZWVDbXktc1o3V01tb21wbFYyU04teWstbGJkOU0yTUZjbHA5VVlERl9aTzNFcTlPU3M?oc=5",
+   "date": "Sat, 26 Dec 2026 07:07:48 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "NEET PG 2026: Delhi HC seeks MCC response on seat resignation rules, round 3 re-registration allowed - India Today",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTzF2ZldKNDJhQnJGSnFaNzQ3NThRU005Xzk2UzZfSVdWazJ3U2lrTUo2SkRYYmxqVUJNWHVlQ21TNndkQm9UOGdTRnVCRkdwZFQxSkRnRXNvTnA4ejlYMHJJQUY0b3JzMnBfZUhGV0VmVG51djJoYVo0MVhyNzhDdlhtRHlBQ3B1ODA3dVBjQXNoZW1ONGgwMV94ZzNkWG1xMGtDUGVQTUJLdFREX0l3OTRqQy0tS3MtWDViNmxGdE1wcVBWeFRMR08wcVVFZFpRV2tnNDFfTEloZ2dZamtibFluNjRRdw?oc=5",
-   "date": "Tue, 22 Dec 2026 06:47:45 GMT"
+   "title": "Will MCC Reduce NEET PG 2026 Qualifying Cutoff Amid Large Number of Postgraduate Seats Vacant - Shiksha.com",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMkZnRkhadWR2YkhHdXJzcGZMUEY2WXBjdDAyYlM2bGpBYVJGcGFZcVdhaEVOb1k5MDJJN3FVUzZsSk1URXVHYnBJcmtPVU1taVJZTmhZU3lfeC1USkxULWg0WG9vTHBHMy1sR041UHpGZ2w5emhkWHNEcFIyYVJmV3hEcTJXYlc4Zjl5RHF3VUpBanFJMEUxRjliME1EOXd0VmNqeGxObjlXNmVfeVo2SDZUSWh5ZWVqN1g3cHd0YUFFbi1yckpubTdxb1M3QkZmMm4zMnBXRkFpN2o5SVl4WHh0T1A5MUVUMkwzNUVDX280ajA?oc=5",
+   "date": "Sat, 26 Dec 2026 05:29:13 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "NEET PG 2026: Delhi HC Hears Seat Resignation Plea, MCC Issues Fresh Notice Allowing Re-Registration for Round 3 - Jagran Josh",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNanJhOGUxR1Flak5QR2xKb0p4YnNFLUJ2d1h0WGlIeDJ4amxyaUctREJFaHJnWi1nYXFTQjl4ZFVLdm9UVG1JUDI2ckNMMlhpN0RUWW44M0xhMW5hTHBTMmszNS05VnRYSTJCY2xFTHo3X3kwN0p2MURGSUloN3FfQVppRnk1MmN0dE5GdGljc3o1SDVUbmpjeVJwMXd6M2hVaEJLX2YtME1IM084dTY5YlZ4dVQ5U2dPcm0yYkhtNi1JOXNoMUVMM0VleHhGMHV2b25TYVYxRXVuU3NvY3pNOEJn0gHoAUFVX3lxTE4wNzcyRlgwdE1YWlNXYlFxQ0E5QzBiR0dYSjZRT0s4V19HREZCUXZZaEg0bXF0X1Z5eU03cS1SNVVaRU1QZXc5UUVuT0tGZmJMZ01wSE9VcHBPOUQ1R1BFSXNzV0M2VzMwXzVPVS1SOUcwVHEzeXpCNHRhY09PM0t6eW9lSlI3LXd6NDdnQ1c5YWo1aEZGbjJDZ0dkRGtXbWVlZEo0WkNRSk56ZXlFTDVfZUtmb1d3UmlLTlBZZ3I5VE1zUGd5TUZvbGxkeUNFYzBlT3F6dzN4cUpveUU4Q3dVM19ud1REZG8?oc=5",
-   "date": "Tue, 22 Dec 2026 08:22:18 GMT"
+   "title": "NEET PG 2026 Counselling: Qualifying Percentile Revision Likely Amid 20,000 Vacant Medical Seats - Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDBlUW4yejFkYjJXSmtndTQ1QU1BZW9qNTMybWRmZFg5NkRPZHpCSGV1OVZCUERkU1JtMTd3XzdVcFZOU3hsS1ljc0p3R0NHSGhQUlUtNWhrX3duc3BRRUd2Yi15WXhTbDB0Y1FLMHUxSmNLUXZ1Q0dlTmVudmdoaHhjaG5YejE0T3pGQjNDa3c3YjN0ZXpPVmdnZ1FvQVVNVkI5Yk5kTUdNMjhpVk1TQnBpSTR2NXZfY3Fhc1V4VFdLenNpMVRnRmJiUDZPN3A3XzFxa2VEa9IB3AFBVV95cUxPOGk2YUhGTU10MTNKd3pMUUVDXy1MLTdVTUt6VWExSGl3b0xMVGVqWHhHWl9nSy1kWGVpTl83Umk1N0R6QjNRUFl2S016VEE4U2VkRU1zNWUzSGhYYUdsaXY5R1poUXd3QTh5RkN0ZlpweVNWMUxQSWRZWDN2bWtUUDFEZnJWaHpWU1QwTmpaR25DUldaNXJHUEtGaG14Z2pka1ZBUGcxSmQySGxUcjFidXdGcEFjYXhRYXZMTDRWU2h5UzNqT25ZSXBiMzJVLWNuTmMxN3BVTU9FcTZk?oc=5",
+   "date": "Sat, 26 Dec 2026 06:45:40 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "Centre considers lower NEET-PG cut-off as nearly 20,000 seats remain vacant - Goa Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVjdQOEduaDN5NFUtcFBhVVdYMldqS01CZC1WUjl3blA4eFJRdFV0aG1GMTA5WTZJU1dDUkRIZTdNS1BaamlPUk40TlhYNHdQV1hoQXpRSk9Na0V6TmZFWkRhS1lzLXdULW5nZTZ6ZG9RVG1iazU4Q0hDRFQyVmc4OHpMN2lLR0Iwcnd1ZU9YdkZUcG03aHFXUGdCcjJILTR4WEE?oc=5",
+   "date": "Sat, 26 Dec 2026 04:47:26 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "Govt may lower cut-off percentile in NEET-PG - Ahmedabad Mirror",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kdTIwdU1fbVV3S0tIOUtFOHBmWUhiWDNrcEFYbU9FMzZkU1lXa3BvOVU4Z1QtVjJjZFREUHg2dV9oVXJXaW4yX2g3NW1EaW5qdWtlQVJUN2hucENPUE4tYk1QUFh5VTFTTkJvQXZ1bkQ3T2U1VFp3?oc=5",
+   "date": "Sat, 26 Dec 2026 05:49:23 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "NEET-PG 2026: Centre weighs cut-off reduction as 20,000 medical seats lie vacant - India Today",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS2FKRGtrem01VnlfNG1DOUVxOE1nMDc1emMxQnJ5MWdic3ZvbG9tVEM0Y3hxT2tRTFV0WEs0eU01bjNYUlFYeHA1eWd2RVE4dXdPWFl4aDNNbjg1eVAxdjZIY21EVVpiVC1Cd3dOMnJVSzU0N1RFUGZYd0pBUEI1aUhXTFFsZUxuTDZRX3duZVZHbFpTU0R0OGIxNldqQ0FLTTlrcC1ZT3VzQldfdTdlU1JnTHE1NzZIdjdHQUNwWGFwbF9rR21FYTdZbGd1a2JoMHpkMWQ0aUF4SnUxTnk4cDE5bExIY1XSAecBQVVfeXFMT0thSkRra3ptNVZ5XzRtQzlFcThNZzA3NXpjMUJyeTFnYnN2b2xvbVRDNGN4cU9rUUxVdFhLNHlNNW4zWFJRWHhwNXlndkVROHV3T1hZeGgzTW44NXlQMXY2SGNtRFVaYlQtQnd3TjJyVUs1NDdURVBmWHdKQVBCNWlIV0xRbGVMbkw2UV93bmVWR2xaU1NEdDhiMTZXakNBS005a3AtWU91c0JXX3U3ZVNSZ0xxNTc2SHY3R0FDcFhhcGxfa0dtRWE3WWxndWtiaDB6ZDFkNGlBeEp1MU55OHAxOWxMSGNV?oc=5",
+   "date": "Sat, 26 Dec 2026 04:14:13 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "NEET PG Counselling 2026: Government May Lower Qualifying Percentile To Fill 20,000 Vacant Seats - Jagran Josh",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOekNRbWthbktkX0FzYmVGLTFjVkxUQU1ldzZYcmdVYnNuNnZFNEJqTFNuZFZLZTM1ZXMza0xLNXplQkpNQ0NLX3IyS2hnb1oySmFGWUF6SEF2cFY3VzBOUFVmM0VkbkpCQl9saTFNMXhhbU10NjFrVm5yVjU1Rkd3b1BPNVVWX09ITy12Z2tKc0lTY1B1TE9PN2kzd2d0QW0wYjIxT2FzLTBIRG5hUm5DRjI1X1hnUExKc1EtQXozNGhkc1pOQUdoMFgwRklxd9IB1AFBVV95cUxNSEE1cHRCcE1wVmhqbE83TXVPZ0o3clJxSUN0clBxNmxaTlJ4bUQ3Zmt5bElsd0ctbU5Jc3NoeXNnQmRJOGZHeHNzcm94SjZXV2R6WFk0Y3E1YkNVTnBtV0NKdXNOTFpCZEM0bWRlZGF6N0VXVUNTbUpNcXNoM0xxY25odlJhWUtCMjExY2JGOTd2T3pTbGFxa2NSbDVBLWFsMWpNTEpyWmhlUnpzSFNYdkZsNkVYa0RLazhCOWZTY1MwTlNWMEJvMVJvNm91R29lRTBkQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 05:19:58 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "NEET PG 2026: Government Reviews Qualifying Cut-Off Amid Seat Vacancies - Sakshi Education",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckdfYmZWQ2cwUjhHLUpQQjdMQWdJMmpHQ0lZWElUVDc3b1FnVzBEM3JkTmFzQUVZNUFuMEN4aFBDZ3YzdWdUZEFCWnVHMGdLR0FNWkNXT2s1WVowbFJSazBpWTgtU1hteS05RjlZRlZhelRRVE1jR01ncExGWHlDdjIwMG41WWlwOWxKMHFqMnRtbDBfZEVCdTk1STRvTnM5cF9Ua0hXWFVSWXBPeHdiOVJKVnRSRVJLb1U3WkJYZXpKRU0?oc=5",
+   "date": "Sat, 26 Dec 2026 06:49:29 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "Centre weighs NEET-PG cut-off reduction after 20,000 medical seats stay vacant - Education Times",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTHp2dzB4ZHo0REN1Tk1kZk9lRlh4eWZCMWpqWFBxbnU1aW9PMjVTZEFLV2VYenF3VllFeTg5QS0xSkJpQzJoc1pNN3NySmhOMlZncF9iUUpGZG5qWGN6NW1yV3dLZlRTOTB2UklCOHdmekRTQ1Z5Z3E3WUhPeWhfYWFKUU9SSEt2OEZZZWQ1T2Ffck5TdjcybWduVTVNT0RPblF1c3VOLTdfOEEtQlA2SlhLZzBmS0NNYmlBMlhZdDJCbVMyRnl1bUdPemg4d3h2UGV3dC1R0gHbAUFVX3lxTE0xQzF0MmJ5SFVVOEpEaEZHYjI0VzhhZnpsYzd3anllaWpJM0M5ZnRxY0lqVjFxd1FCQXFwanVzdUw5b3FqdzNLaTRfRUh0VVVfQmtQYVhPa3cwSlh3cEVkaVNVaHlVU1M3dnhkdHNOMlZfTmlfNHoyV3JPekJ5S2RsT2tGTmVucDRrTWdFQkhfb1F0WEFnelA3Z19GSHRuNGhvV1dYZkRJdHpidm1qaUZya19sd2RMMFVHeGpRMzBRRnVKc2k3MXJZclFZM1Y3WndHNHBkR25DeXREaw?oc=5",
+   "date": "Sat, 26 Dec 2026 05:53:00 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "Centre may lower NEET PG cut-off as 20,000 medical seats remain vacant - FlipItMoney",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3dNbGV1SFd4M3UxaWl1cFlKU3I2a2d3NHpPSncxNnJaelNsbGVMV1dJNUI4eGtyM1lCRzliOGN4dFl5N2VSam9kYlVWLU1va00yZWw5NXBtZjZ3RUNGU01nSDE0VVJMRnRVekdMY1pCQXhzS3FXV2V3YXNVRndwQmF3bkIyc2hYMnFnekc5YTJKcEx3RE9FNEhRak8?oc=5",
+   "date": "Sat, 26 Dec 2026 04:48:46 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "Centre weighs NEET-PG cut-off reduction amid 20,000 vacant medical seats - Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZGdVY2ZPeld4czhSTFNUWHlaYmVUSXpjRkZ1N0tyLVdmNlpIb1FJSTMzSkVzWF85dVBOMXl2empwSmFEQTc5MmlYUWhtVXdtVW9HRFFWZkR0Z2w4Z2hpTUlRblVIeXJWUUJxaVpkZGtvWU52UGpMMlVSeEo1NVg4MzR6WHpkdmNjWklyaHdWM2xzVVZYdG5FSlAwY212S2JJbXRWNjVGX3VwQ3B6ZmN4bWlYUVR6U2lVSmp6ZtIBwgFBVV95cUxNT19vM1hwdUNZT0ZtN245R0M1Wk8zWXB2RjM5UEFKblFvZEtKaG5RcWlRY0hDMEdqXy1jNHEwWFdjOFB6cmlwNlItMU10SW1LYWRSVUI3QXlXdjhqdEEzQ2pTODVGd0p2N25fSWJibFBydVctNTY3R1ZFUHFzX08zZnFkUnZNbGtwdGRwNWlmZ2hnYWpPMDNxU3RHdUZLdGZzUFg3YXlfRkpCMG54MVZMd3BnS1RWb2xKaVF1NHZBbW16Zw?oc=5",
+   "date": "Fri, 25 Dec 2026 07:54:48 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "NEET PG 2026 counselling: MCC gives final opportunity to resign allotted seats - Medical Dialogues",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdDlTekQtdjkzNEI3RTF4RGswZTFiR0l2bkJsMFhWWGEzdXFiOEwwZ2VNdEJLY1VhMm8xUlA3ak1Jd1FVZ3o1T3AyOGMwbER3enpZMUxscDBKR1Njc0V3NFVoRHFFM2tQWTFpeFVKemRBaE1HTjI1TGNXVzBPZUVqSTZWemhoNWtDdTB2Sm96VXY4Z3hJOVlVQjdnTU5CRmR1bEttb2lMXzk1VDZsU1FubWZvajVYcTNGR3BjV2V2R0Exa1JRTFhqSlVxbGhOd25XZDc4T0VkbHBlYmJqbllv0gHkAUFVX3lxTE1CZnVOd1h5blNhVFY0OVkya1lTc2tZRE1zbURfemYyekpYV2lCT2ZubFFFaVdudHJ5VGtnZi1ObVRGWUVRUWZtaTM5UHZyQXV3d0VVWkljaXRBSVNIcmlMMXJjWTc4b0o4eTFNc0R2TXg3SGMwZTN1RTNCQUFnVXBmU1h4d25CcElUZE90MGVGRFNQMENFX3VmaFNiWHhQMi0zU0tHXzR6T1BaM3ZvM1hSSVd3Sk9lTFJhR25BXzh2c21wcHNyOVF0SGhCeXF4RFc0RjA5d3lRR2dKUWI3SExzZ1JVLQ?oc=5",
+   "date": "Fri, 25 Dec 2026 07:48:33 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "NEET PG 2026 Seat Resignation Deadline Extended; Check Round 3 Schedule Updates - Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR0NlZnRKeUdvN18tVnAwTjdEN2dNWk0xUXZ6c0xkblZONUhsQXEwN1hPSFB4YnMxWmVPVmtsV0RTTmR6LW55RVE1M19tUG91aGluTFEwQmd5bzhVdWpWRXVqUXRLaDN5UDliLXM4bExwS1FZdVdvZURIRl9NMEUydDN0UmRPajZxWHZQTkxuVkxUbllPcTJTN3Y1UUo2VnlYN2Vfa2ZLS1dwNlRYS05TZm9Zb0std0l4XzB2R0tmcW1TZnRNY1hXS3dCWXNna1JYb3fSAdcBQVVfeXFMTjV1cl91am1UVTRhb0ZpcDF4bGZ5RkJRYmF4Z1Rtb2N5SjFfSURTc3FzSVBmbEVlM201QWpTSUlFX1gxREI4ZzEyREZMd0t5NjdfZWR5SmV6c3JWRUxxM0RjT1hYQzE2alZQU1o3ckMydnhwdE0zNjdTTjV0dkM2ODFTN2VQU19Kd25Va09xMG90SWFJenFITE1NRDZIdW13RzFOc3dJQ0ZWR1JZSUxpTXYtaVhSZHVLRnNNT3J6a3ZrN1N0OTk4VmlQTmtGYUU3V0FBTE15U3c?oc=5",
+   "date": "Sat, 26 Dec 2026 04:00:41 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "Chhattisgarh NEET PG 2026 Counselling Round 3 Seat Allotment Postponed, MCC Schedule awaited - Medical Dialogues",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNa242ZGpBNTB3bGNiYjlHcDBkNGdQRVF4VmNEcWZKdld0QUZPWU5mVHJOVm52aDhoTExVWTJoV0VnY2FoRlVvZTFxdEpCTWkzVXZDVkM2ekNobG5nQTFyMDI1S213ZXlTUS13WU1SUE81R0JGN2NpVEk5RHRSdkZpWjJoZFJwOVlaZE1JQy1YS21FRE1FM212WnhwcklSUGZmMTRnelMzWmw1bmFRQzdDeHNRbEs4MG9EZGpLTnoxbDFMVFNyd3FOaFBhSDBQRjByQ1diQ0pTaGk2R19DMVBtajFOV3NxUDFCRmpZcGVCQXpCZ9IB9wFBVV95cUxQUVAxTFZDd3J5QlM2TjV1SUVlSG9yeGR3WTc4RXMyVWt5RzRZMnFRa2ZZMDk4M0d2WURaXzJ6MHFFYVFwVVpMTlV4QlhFMGJVLWhDdi1DY2dzRnFjRjIyLV8td1NneXo3ZmFRRGpfVUk0a25ockVDd3lzUjZXSVJJOThNY0NsNk9vdGRkVVhvMUNadk5xb09LNUFNc1p0OGlSNlpuLTlQRnBVX3EzNDlCVmhIajBtQkJxS0dOMjF1UUlXTWMyeDlzWE5hNnNwTzdHdkhHVjlLX0hEUDFJOFZueHB1SzBzeXhBOFZxektrbDNmODJsbnlV?oc=5",
+   "date": "Fri, 25 Dec 2026 12:45:44 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "NEET-PG 2026 Cutoff Drop Proposed to Fill 20,000 Seats - The Avenue Mail",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcjE5d0lBa3VNWnEzT2xSeUpwb2gtZ0lST1NrRVVTNTN5ZjFTOFRncXIzOURBcXN1SUwwdkdtcDczX0RrMXlGVjJmNUNLTDh1WVEzTTQwOWsxclViVTd4Zlg5dDhIM0Y3VHRMUmJ2RjltME8tNWpSWDF3UXRvVWo0bUN30gGHAUFVX3lxTE5Ga2MtS2tPUlhiNHpzblc2eGUtMmNrVGFYUE1iSll3ajhrbmIwWExlVzVvOHhvcVJFdUxnYmt5TWxldmhSUnJ3RW9CNHcyWEx1dEtRbzdSVVY2QmJ3OWczVkkxQ1JDdnZxS2Q5X1l6bUxFcVo0TE5KSnZMc3FRLWE1NEw4UDRoOA?oc=5",
+   "date": "Fri, 25 Dec 2026 16:49:06 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "NEET PG 2026 Counselling: Government may lower qualifying percentile to fill 20,000 vacant seats - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONFRZX0tpNWxvazhic29XWGg3Qi1YeEZfS2hfWlZTSHp3cHd0N0pBazVHVjFsLWJfR2g3NlZGbzRwSkJpbWwwaEVGdWNqSTlZRW93eWp3Z09UOElQMnBQNXdPOTM0LVZlOUxNWFNaVGoxN3AxcDItUTdYQVl0eWI3YkQxZmx5T0t4cjFuNjZhcW96c2o4ZllWbDBsNVhFVWxZcUZldGFOTHNoZlc1TEVEYWsxWnB2THlPNlF5dFp2aEFXWUJGZGdyRUJwY21famkyNllDMEh5UVo0UFhOX3lHYTAyRmh4UVJlV0hQUFM5U2h2c2_SAfgBQVVfeXFMTW5CN2gweERhVW9FRWxTUngxUFJESHlhMzJFcU51NGNfT2xQb3BrdkhUS1pXNnNHM3gwZ19qd1ZRNktRU2VOQi1WOHhIbXNyaEJYRHdnVnZiYWR3MDJrdFVsUGJIVUlHRG5rS3RZVDZZV3FkR2trblVVemxSYWQ2YW9XUWFQYnNWNjczbGVyM0tadTIwQWxmdGJVMnVuVzZmd1F2dEd0M1J1YTJGT1hVcjI4RENORDRLMVBMQ0w0SEthbGJudGQ4RFZXR1ZFM0cyNUQxbnlCVU9CQXBPNC01Y2RsOHRFYndIMzNNVlRySFhpaHlhdGV4V2s?oc=5",
+   "date": "Fri, 25 Dec 2026 10:36:17 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "NEET PG Exam 2026: Counselling, Round 3 Choice Filling Extended, Seat Allotment Result - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLZFFZcV91cWl3OV9DOHFRNWpNYWxUMXZnWEE1YTgyZGtFcFpEcldIRVNmX0Rta0ZCNG5qTENwby1QNk1CZnBMMnBlXzluVmpDSkplYk1SVHU?oc=5",
+   "date": "Fri, 25 Dec 2026 23:02:02 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "NEET-PG third-round seat allotment in Chhattisgarh postponed - News Riveting",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQajlmblNnWlhZNmJEcURFc2dVeGxqNzNaUnllMHRIaHEzV3JCbE5UMHJfRkQ0aWNhWjU3OGNQd29vei1acF9ZdlFoajk3Ym9pQjY0X2p1aEpUcWdtZHRMTEZXX0F1bmN5blpVSGVtZ0xSOW9qQWZqNzN3LVdGNmlTaFdkUFdnNWhIUkl0MlN3UQ?oc=5",
+   "date": "Fri, 25 Dec 2026 13:29:47 GMT"
   },
   {
    "exam": "NEET-PG",
    "title": "NEET PG Cut Off Reduction 2026: Category-Wise Reduced Qualifying Percentile - Careers360",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPdDhQOGNDbGF1ZWUxREZjYU9PY1VOYU5OMmdfQnBtNklKcGV3VUNpT2V6NzdCQUMtZ1ZrRUtIUV9aRXhyakFOV2NoUGdIQ3dEdE4zNkVUdjhjQUdsZGxqemJ1dGpjTm9wTE5LNDFnR2RiQzdnTlVBTElZUQ?oc=5",
-   "date": "Tue, 22 Dec 2026 01:07:00 GMT"
+   "date": "Fri, 25 Dec 2026 03:19:00 GMT"
   },
   {
    "exam": "NEET-PG",
-   "title": "NEET PG 2027 Exam Date: Expected Date, Registration, Admit Card, Result - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUmFUZWVLVU5OVmViN2tNMGxCaTdUUnVvMlpXd2FqTVpFMGpxSjFzYlN6dWY0ZEYwdkF3WDJkZnhwODNsaTJidW9ZWk1yWGY2bDlNdFdBVEtkaEQ1SzY5bndOOWdfU1JPTmlzR3RlbjE?oc=5",
-   "date": "Sun, 20 Dec 2026 20:38:00 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "CUET PG 2027 Syllabus Released: NTA Issues Subject-Wise PDFs, 43 Subjects Dropped - Jagran Josh",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORmIyN1hyQ3M0MlRsZzJxLTFiSl9KUVQ2enRmYjJWZE1ab0g0dFBoaE5CYzVWVFhBQTBBWjdYVmdVbGhzZTFEVXczdVRpa3JZRVlkOVp3MlN5RUpTc0swU1hfQi1XZExwdmQ5Tkhtd2E4VEZKaDZ4S0MyS0VLRkl3QjRVQWQ0VFdZWUpfeml5WnlhVm9FRk0zSVRza0Z5ak1namtqQUtmS1RManFHdkVqb0c1cHRUb1BUSUM1a3M4SmPSAcABQVVfeXFMTkZiMjdYckNzNDJUbGcycS0xYkpfSlFUNnp0ZmIyVmRNWm9INHRQaGhOQmM1VlRYQUEwQVo3WFZnVWxoc2UxRFV3M3VUaWtyWUVZZDladzJTeUVKU3NLMFNYX0ItV2RMcHZkOU5IbXdhOFRGSmg2eEtDMktFS0ZJd0I0VUFkNFRXWVlKX3ppeVp5YVZvRUZNM0lUc2tGeWpNZ2prakFLZktUTGpxR3ZFam9HNXB0VG9QVElDNWtzOEpj?oc=5",
-   "date": "Tue, 22 Dec 2026 09:26:46 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "CUET PG 2027: Registration (Open), Exam Date, Eligibility, Syllabus, Pattern - Shiksha.com",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiN05pT1ZoZElhbWVjVDVxamxvSERfVjlybG9qLVBPUFdqRkUyUnpmc2VFVVlIX0tvdUVrOVdSaU04S2pkZ2xldXZ4WmRQSTFhc1dCZkItYzBnOGFyNzRDY29SN3VMNTg1ZlR0UlZ6Z2tVNjF0Wnc?oc=5",
-   "date": "Tue, 22 Dec 2026 15:30:24 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "CUET PG MBA 2027 Registration Begins; Apply at nta.gov.in - Shiksha.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1VreUIwZFdyM2RQdlVjUHNJY3pnR1JZT0ZtWFpTdzQ2M3ZqMXIxeWxvTlFQYkNCZEVxTC1PNjRzaTdJSDhTdi1iTmp2NWJaRjRjaWY1LUlCZkZNSm9tNjY5UE5OQlhxTXZOdThEVmYwcUFNX1c2Q1piWXd3RHp4djJHZzFxaV9VMHlDLXVnY1J5U3V1RXhDbmVrNzVmV2RaVlZyVWFn?oc=5",
-   "date": "Tue, 22 Dec 2026 04:43:08 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "NEET PG 2026 Round 3 Counselling: MD, MS Branches Between 75k To 1 Lakh Rank - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0hVZk1tN3FRb3ZveVpCdmRKazY3Um5ObnFlaGtFd1lCcGc5RXFfc3VIcE1XM25BbkNHLVV3ckJzYUlERmVaTW9LcXk2UnhDYUpRclZSY1NOTmsxU0dON0NVS3hKMElUQ2V5cVdDTWpHMVBSUDVxcjBuVW1xeUJrSktYTkpnZ3VQeHAwTXBSRjhEdnlRemdjdmJxMjRocFl0eEJDUzJzMVlKZDZxU053V0Z4TlJEdw?oc=5",
-   "date": "Mon, 21 Dec 2026 08:34:00 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "When Will NEET SS 2026 Result Be Declared? Release Date & Official Link - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQmw2elJBSVhVbzFxZ1Z1cHZ0OEVDY0ZNcUNUVW1Ebm1OT2NuYVNNYkZ3WHBBWWJhYUpFQVZYWWgzN0xCVTVLODF2UGVybmFFdWRaWVhtYUYza3JnYjF3RC1QeUktZWJ6VElfbWx6TUpkR2NPeUFJb1VaYklaODJSdXpOS2Z6UzNraWc?oc=5",
-   "date": "Tue, 22 Dec 2026 06:26:00 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "CUET PG 2027 Registration Begins; Get Direct Link to Apply at nta.gov.in - Shiksha.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQjd3MW50VHMzVHE2UmpwMzRrR1hWbnVJUGpGOHpwN0d0TC1FYjllY0JmdmtFMFlNejlRdTJmRVlRNU9QRDRGR1NrdEJfQ3QyTGYySUpVN1pveHdlcUU2V3hzcDg3aDNHVzVycUxOaXlpeDVfbnJaakl5TmQyTGRNd2xfZ3JyaVJfMTdiWW9nY2FjSElZQ29WUjc1a2N0dS1wREcxQVZWTHd2alJKVVVtZldFWnplZ2ZGcjdBWXd4SQ?oc=5",
-   "date": "Mon, 21 Dec 2026 17:35:08 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "NEET 2027 Exam Date: Expected Date, Registration, Application Form Fill Up Date - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85RDRvVko2Njc4aTNScjdkUmx0cHVLMXQzTzVWb0V6Z2JvdmNjSEdhczJLQW5Kd3VXNTRUZU4tLVFKRlE3c29qUHpINXp0YnExeDEzZy1xSlFWZkI4eGZKUXNRSnJNak5VbUtTXw?oc=5",
-   "date": "Mon, 21 Dec 2026 09:51:00 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "CUET PG 2027 Application Form Release Date: Is NTA Likely to Open Registration Today? - Shiksha.com",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZzluNXlXVFRfX0Q1S2xlSU5wZlY3eTd2TVFCSmF2R1l4Umg4aFZjbUtKTUJiRC1panlXMUN2aU5oeFBkcUtYRXo5dHc1cFZoTG4xVUY3ajJLNHJ1UmptSkVPS1daZzctNTFYZlduSVpnQklZNldwQ1JCWHRWZ3ppaDdwTEVxdmo4R1pqbThSLVhpaUV2WV93bmVGT045T1lPT1BVUnRwT0dHcDlqTHlEOGdQZlg0VmsyRnFpc0dkdkVjY2tvZ2twUHlJWVZKMDA?oc=5",
-   "date": "Mon, 21 Dec 2026 06:37:35 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "CUET PG 2027 Registration Open, Apply until January 11 at nta.gov.in - Jagran Josh",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORm41b2wzcjZfZUpkTW5remNmV1psWVE2MHUtRlVXeEx3NTloc3lPdDYxblRfZEZaVFBMQkx0R0pRUExYaVFTNVpTY2ZFU2twVzF5T1pFakdITXBkQ0cxV3JwVkpsR2NqcG05WHdEYVJYRXM4Z2JSSlozYVlZa3lzNWJSTHlKMjcwTmlUdkNFeExPRHZ4YjhvZmdBN05OV1pVYXJaUVZUOTh4UdIBsAFBVV95cUxPbU5ZSXNLSGRuak5jOVhLQVNBY0FueFBMQl9HU2s4cU16ai1KbVlGdDQ1c3Rja2Z3aDJYbzU3YjV6UHh4czJjaXdWdElsVVgwbDFyNWg2bmFYWTZkcEUteDhnSDV4OEU0Y2lOSXpqOC1sLWlTZTZMV3VhcWxhQ1U3XzU2RWFRbEtGcUtZV2VUNUwyMWtjNmZtY2pNS1lkdnZxUjc5YTV2bzlkSTNESU5TdA?oc=5",
-   "date": "Tue, 22 Dec 2026 01:09:58 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "INI SS 2026 Counselling Round 1 Seat Allotment Result (December 23): PDF Link - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQW9IVUw5M2tPUkI5enhzSmFRWm5YLXdBaVMwVVNlZWpYMGJtczRIUW55WXZKWTZOSDhyT3BBX0pTa1YtZnByT0U4TC1yNHdSVmlDdnVIdkRSc1c3bzBaR0NXUzdESE90Q19ocjFDRXc2U1MteC16cmZ3SE1scVI2NWlDR05LQXBKa2JlMWJLcHdZcjNna056UHZB?oc=5",
-   "date": "Tue, 22 Dec 2026 06:55:00 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "INI CET Jan 2027 Counselling Round 1 Seat Allotment Result OUT: PDF Link at aiimsexams.ac.in - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcDRsVmdCbWRxdC1oNkF3d2t2cGhSX0dpZFBGX2daQ0ZUalBJakh5cGlocTZzMHJ6VVp5b1hodUlYOU9uaUd0WUd2YjRNTUVkUzAzN3NuY3UyNF83aTQ0WEFLeTUtdWo2NnlpNEltZlZmaWtELTZ2anZhTTg2YWZCSVYyVTBOYVFqWHBUTllZT0VYMVlPeXhEUUtsQXhxRlFu?oc=5",
-   "date": "Mon, 21 Dec 2026 19:19:06 GMT"
+   "title": "Government may reduce NEET-PG cutoff as 20,000 seats remain unfilled - FlipItMoney",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWMwRVk5RWdZRjF2WGgtY3BjdnpFbV9SYnR2NnVWcWF2MElBQzdPOVB5LUxJcUROcVpMMEx2VDV3YnBpdjl2OVVDOUtHVEZncmdrVUptdzlGdWJFQjFoUmQ5cnF4NUF6MFRtTHRZdDNXSmpQSUJuZXdMVTVhR0JVMjh4em1IOUE5TDJHelVleUNDS2l4bjVhcXBn?oc=5",
+   "date": "Fri, 25 Dec 2026 08:47:50 GMT"
   }
  ],
- "checked": "2026-12-23T00:54+05:30",
+ "checked": "2026-12-26T23:12+05:30",
  "seen": [
   "003766efa3e1",
   "007bb1065d0e",
@@ -960,6 +960,7 @@
   "0384d1d5c9b2",
   "06cc76f8d92d",
   "0702ca7c4ca5",
+  "07d359cf5177",
   "0867cc7cd687",
   "08ea0af7ea82",
   "09d16e5d4efd",
@@ -1038,6 +1039,7 @@
   "44218ef84e91",
   "44575d00036e",
   "449edb20d9e9",
+  "45e5cb6986e8",
   "4605ef2a913f",
   "483acfd4e378",
   "4877efb7ee88",
@@ -1161,6 +1163,7 @@
   "b2fb4002350c",
   "b34058778f30",
   "b42c948c5aab",
+  "b4e1b60279e1",
   "b5d260f89cbc",
   "b6c762f163d8",
   "b6f2a65d9ba7",
@@ -1188,6 +1191,7 @@
   "ceac351d7285",
   "cebc01f61fb1",
   "cece51952d5b",
+  "d001ea213257",
   "d11afa82cd7f",
   "d13047f55bba",
   "d163b09ef2db",
@@ -1196,10 +1200,12 @@
   "d58a33796db1",
   "d5c3714f1128",
   "d680e45671ac",
+  "d68c0c05fd58",
   "d82eb4e5e79f",
   "d955c7f6eea2",
   "da1cbe5371d5",
   "dc49aba5dcae",
+  "ddda70ab6ff4",
   "deed99c8c82a",
   "dfd746b60f17",
   "e033dd6a3dee",
