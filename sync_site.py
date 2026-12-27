@@ -461,8 +461,11 @@ def render_support() -> list[str]:
 
 def render_ratings() -> str:
     """"What students say" on the support page, from ratings.json (ciel_study_bot/site_ratings.py writes the counts).
-    EVERY rating counts, low ones too. ⚠ Quotes and first names only after that person said yes, like the credits."""
+    EVERY rating counts, low ones too. ⚠ A line shows first name, stars and date, nothing else (Nawar, 27 Dec 2026)."""
     d = json.loads((HERE / "ratings.json").read_text(encoding="utf-8"))
+    def _day(iso):
+        t = datetime.date.fromisoformat(iso)
+        return f"{t.day} {t:%B %Y}"
     n = {int(k): int(v) for k, v in d["counts"].items()}
     total = sum(n.values())
     avg = sum(k * v for k, v in n.items()) / total
@@ -471,13 +474,12 @@ def render_ratings() -> str:
         for s in range(5, 0, -1))
     quotes = "".join(
         f'\n  <blockquote><span class="stars" aria-label="{int(q["stars"])} out of 5">{"★" * int(q["stars"])}</span>'
-        f'<p>{_esc(q["text"])}</p><cite>{_esc(q["name"])}</cite></blockquote>' for q in d.get("quotes", []))
-    day = datetime.date.fromisoformat(d["as_of"])
+        f'<p>{_esc(q["text"])}</p><cite>{_esc(q["name"])} · {_day(q["date"])}</cite></blockquote>' for q in d.get("quotes", []))
     return (f'<div class="rate-box">\n  <div class="rate-avg"><strong>{avg:.1f}</strong>'
             f'<span class="stars" aria-hidden="true">★★★★★</span><span>{total} ratings</span></div>\n'
             f'  <ul class="rate-bars">\n{bars}\n  </ul>\n</div>'
             + (f'\n<div class="rate-quotes">{quotes}\n</div>' if quotes else "")
-            + f'\n<p class="fine">Every student rating from the bot, good or bad, as of {day.day} {day:%B %Y}.</p>')
+            + f'\n<p class="fine">Every student rating from the bot, good or bad, as of {_day(d["as_of"])}. A line you wrote with your rating may be shown here with your first name only. Want yours removed? Send <code>/feedback</code> in the bot.</p>')
 
 
 def render_contributors() -> list[str]:

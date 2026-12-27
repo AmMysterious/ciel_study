@@ -1,5 +1,5 @@
 {
-  "_comment": "PUBLIC. Star counts from the bot, nothing else. A quote goes in only after that person said yes: {\"name\": \"first name or anonymous\", \"stars\": 5, \"text\": \"their words\"}. Never an id, plan or amount.",
+  "_comment": "PUBLIC. Star counts and rating lines: first name, stars, line, date only. Take a line out at once if its writer asks.",
   "as_of": "2026-12-27",
   "counts": {
     "1": 0,
@@ -8,5 +8,12 @@
     "4": 4,
     "5": 17
   },
-  "quotes": []
+  "quotes": [
+    {
+      "name": "NAVI",
+      "stars": 5,
+      "text": "The questions are the best",
+      "date": "2026-12-27"
+    }
+  ]
 }
