@@ -479,7 +479,7 @@ def render_ratings() -> str:
             f'<span class="stars" aria-hidden="true">★★★★★</span><span>{total} ratings</span></div>\n'
             f'  <ul class="rate-bars">\n{bars}\n  </ul>\n</div>'
             + (f'\n<div class="rate-quotes">{quotes}\n</div>' if quotes else "")
-            + f'\n<p class="fine">Every student rating from the bot, good or bad, as of {_day(d["as_of"])}. A line you wrote with your rating may be shown here with your first name only. Want yours removed? Send <code>/feedback</code> in the bot.</p>')
+            + f'\n<p class="fine">Every student rating from the bot, good or bad, as of {_day(d["as_of"])}. Don&rsquo;t want yours shown here? Contact us with <code>/feedback</code> in the bot and we&rsquo;ll remove it.</p>')
 
 
 def render_contributors() -> list[str]:
