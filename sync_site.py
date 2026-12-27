@@ -477,7 +477,7 @@ def render_ratings() -> str:
             f'<span class="stars" aria-hidden="true">★★★★★</span><span>{total} ratings</span></div>\n'
             f'  <ul class="rate-bars">\n{bars}\n  </ul>\n</div>'
             + (f'\n<div class="rate-quotes">{quotes}\n</div>' if quotes else "")
-            + f'\n<p class="fine">Every rating given inside the bot, good or bad, as of {day.day} {day:%B %Y}.</p>')
+            + f'\n<p class="fine">Every student rating from the bot, good or bad, as of {day.day} {day:%B %Y}.</p>')
 
 
 def render_contributors() -> list[str]:
