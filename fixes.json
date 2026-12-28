@@ -2,6 +2,12 @@
  "_comment": "Public log. PRIVACY RULE: never name a reporter, quote their message, or include a Telegram id. Show that reports get fixed, not who reported them. status: fixed | in progress | planned | wont fix. ⚠ Only list PLANNED items you actually intend to build, and never put a DATE on one — a missed date on a public page is a promise broken in writing.",
  "fixes": [
   {
+   "date": "2026-12-29",
+   "area": "Bot",
+   "status": "fixed",
+   "what": "The free check-up for new students is shorter: 7 questions instead of 10. It opens with three short ones that most students get right, and the next question comes by itself. You still get the report card of strong and weak subjects."
+  },
+  {
    "date": "2026-12-23",
    "area": "Question bank",
    "status": "fixed",
