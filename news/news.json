@@ -803,29 +803,30 @@
  ],
  "sources": {
   "NBEMS": {
-   "ok": true,
-   "at": "2027-01-01T22:59+05:30",
-   "found": 194
+   "ok": false,
+   "at": "2027-01-02T05:13+05:30",
+   "error": "no dated rows - page layout changed?",
+   "failing_since": "2027-01-02"
   },
   "AIIMS": {
    "ok": true,
-   "at": "2027-01-01T22:59+05:30",
+   "at": "2027-01-02T05:13+05:30",
    "found": 0
   },
   "MCC": {
    "ok": true,
-   "at": "2027-01-01T22:59+05:30",
+   "at": "2027-01-02T05:13+05:30",
    "found": 16
   },
   "NMC": {
    "ok": false,
-   "at": "2027-01-01T22:59+05:30",
+   "at": "2027-01-02T05:13+05:30",
    "error": "no What's New rows - page layout changed?",
    "failing_since": "2026-12-31"
   },
   "Medical Dialogues": {
    "ok": true,
-   "at": "2027-01-01T22:59+05:30",
+   "at": "2027-01-02T05:13+05:30",
    "found": 2
   }
  },
@@ -856,21 +857,9 @@
   },
   {
    "exam": "NEET-PG",
-   "title": "AP ICET 2027 exam date out, MBA, MCA entrance test on May 13; APSCHE announces calendar - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObThScGpvVGQzbW1PR0VLMHg4UVRuSGVCaVh3YXo3SERKR0RMcHhfODF3MUJGUEswOGZtYkhxZ0c0bWR1VHl0c1I1SG40WEZwamstZ2oteVJGVjFyeTE4b083dTZVYUU4d3AzeWFTckVaTldkN1pUNzIwOGhQOXBockxVQmE1LWxlODhla2NsUnY4YUlNZmpEMTJ4Znd4V0VzZHpnWHZOcG1vU2FMUjY40gG0AUFVX3lxTE8zNEdIM0R5NTE2WmtzTThUTWE5Zk1kallxWWxtM1VEZWJDdlNjZkMyOW9CeHRWLWs2dEFURFFKTXNpRHJWRU85cGhuT0Q1QjVmenoxR3lXbXJldVpfeEd2ZGRmQk1tNFZQQmRERDU2eWZfQVo0dzQ2cS1TODdmSXQ4ZnVBT0ptM0JnOUJoSEl3MW9CSHZoYURab0xnVkdqaE41bFkzb2g5Sy16b3A5ZEFZb0tiWA?oc=5",
-   "date": "Fri, 01 Jan 2027 03:04:54 GMT"
-  },
-  {
-   "exam": "NEET-PG",
    "title": "20,000 PG Seats Vacant: NEET-PG Cut-Off Cut by 10 Points - informeia.com",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hOVJ2SkdHaFRPUjdEX1ZHR3Y0a3E5dk5pTkt0eXMwYkNYYW5tS1h4YlliOHBpUUtWMWxqcU1qWkdYMVFIbEs2OHhLSDhiXzZ6N2pKOFJfNzY?oc=5",
    "date": "Fri, 01 Jan 2027 00:02:01 GMT"
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "KVS School Holiday Calendar 2027: Check Kendriya Vidyalaya Sangathan Gazetted Holidays, Summer And Winter Vacation Schedule Here - The Daily Jagran",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQdHF6Wno1SHFYR3E3SHJseTczd2lLN0xHSHJVbTBjcXc1ZGZZV29wekdIeE5zWHBTSUhERTJ0SVdPRTJpLUlZTVJFTEpCYm5FSGVONGdvQTlrRjN4N0hudTk1Sm5lRW1zYnBtVmNqRXhSUGUxRi1XemptVW1FTWt6aTJhT21YOW1QbkhIaVZZQkttNUUzWEladkgxWlV5VXdzdl9qb2MzTXEwMW1JY2R2Tko4dGZHOEpaRlNpZkRKdWxOWmptLURFTUtKa25rcXZxRFdiRWRWcWUtdDk4RHlCakJHQWswZEZYenpWUTJhZ1FNc0ZOTEpJUzYzNDhHdVAzM3Z4Z3lIYlg0NFJNcmfSAZQCQVVfeXFMTmRfN0dJT2FhcGRXZ1dnanB2SC16SWotbDFzSzlqNEM3azBhQVRUSFBLbVFjVUV0dm1wZW83dzNSS3RYLU1hc1ZHLVNIejN4NGN6aHA2aU5Ja05aaW1zZU5KeHR3eG1zeXp2dWFpVjF3eU9VZlh0SGZvSjVaUlc5SDlVTGVUbmUwZ1IxOUZiVDBMdzdaQ3BVdmlvVnhKRE5VT3FFcTlzX0J6V1pyd2NEVVlMYUxpUVVwRzNGSl95YkdSZ3pmMXJQdnBKeEJmVFQyc29taERMTTBWVE1lLVNVWWNHVWZUOUhPLTI5VkxRMnlTUzNZZ3NpeVZ4ckx1cFNPR1dVeEw1RDVXeXhIQURDRW1rYkVG?oc=5",
-   "date": "Thu, 31 Dec 2026 07:52:16 GMT"
   },
   {
    "exam": "INI-CET",
@@ -882,10 +871,10 @@
    "exam": "INI-CET",
    "title": "NEET PG 2026 Round 3 Counselling: Top 30 MD/MS Colleges With Most Blocked Seats - Careers360",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSXd4TWU4YndmSXdEMWlNSExyUE8wQ1kydWsyUUFMSVVFd2s2X0dsVHZFckhDdVh6S0tndExMOHNDZEdQZldCbGRkeVViX3VFNWtXa3Z4WUYxVEU5U21uWHkxMjVpOVU2TmdCUUZ4V01OTUxrSUd4b3lONEtYSU5LU2xYT3JjVlNDNDQ2VGdLV21PUnk2cDN1ZnBPMllZZVE2SFlXMw?oc=5",
-   "date": "Thu, 31 Dec 2026 15:46:47 GMT"
+   "date": "Thu, 31 Dec 2026 08:00:00 GMT"
   }
  ],
- "checked": "2027-01-01T22:59+05:30",
+ "checked": "2027-01-02T05:13+05:30",
  "seen": [
   "003766efa3e1",
   "007bb1065d0e",
