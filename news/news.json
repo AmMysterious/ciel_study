@@ -803,30 +803,29 @@
  ],
  "sources": {
   "NBEMS": {
-   "ok": false,
-   "at": "2027-01-02T05:13+05:30",
-   "error": "no dated rows - page layout changed?",
-   "failing_since": "2027-01-02"
+   "ok": true,
+   "at": "2027-01-02T11:57+05:30",
+   "found": 194
   },
   "AIIMS": {
    "ok": true,
-   "at": "2027-01-02T05:13+05:30",
+   "at": "2027-01-02T11:58+05:30",
    "found": 0
   },
   "MCC": {
    "ok": true,
-   "at": "2027-01-02T05:13+05:30",
+   "at": "2027-01-02T11:58+05:30",
    "found": 16
   },
   "NMC": {
    "ok": false,
-   "at": "2027-01-02T05:13+05:30",
+   "at": "2027-01-02T11:58+05:30",
    "error": "no What's New rows - page layout changed?",
    "failing_since": "2026-12-31"
   },
   "Medical Dialogues": {
    "ok": true,
-   "at": "2027-01-02T05:13+05:30",
+   "at": "2027-01-02T11:58+05:30",
    "found": 2
   }
  },
@@ -839,15 +838,21 @@
   },
   {
    "exam": "NEET-PG",
-   "title": "NEET PG Cut Off Reduced, Are You Now Eligible? - PW",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFZzA0eHdYdkFXcVVqdTAwUkkwU0N1Nk1laUpOVGJ6TnN2bVpvLTFsZkplQXpmQ2tRR1ZoZThXUzNzRlllUTF0VExpN3hfd0I4S21RSi1XVExBbUhW?oc=5",
-   "date": "Fri, 01 Jan 2027 07:50:20 GMT"
+   "title": "NEET PG 2026: Registration and Choice Filling Window Opens - Sakshi Education",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHB3dmhaNWtMRXB2aHVMOEhRdDFuS0NiVnhPeHdKWFI3MHRKcnAwSEQ2TW5EZjhURGoyVm9wRkFuYmdtZFJXbDROR3lheHlJeU05bVJvNmNITGJRVTJ6U05TNVN1QjBsTlhRb0VHYkp6cUEtbDNDSHJXYUwxRkc2T1FHalZscVZLY29DUHZOSURIY25Ga3JVX1lZOUpvMjFtM004Q2RKdW95OG1SS1dVRGlVZl8zbEU?oc=5",
+   "date": "Sat, 02 Jan 2027 05:46:05 GMT"
   },
   {
    "exam": "NEET-PG",
    "title": "NEET-PG cut-off reduced as 1,500 seats lie vacant in Gujarat - The Times of India",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRXFLSGgzU0FPcWRjZl9pZnFNWjA2TW9aRlpQQkttMTBwT0JyZ0dhNFFwbUkwMmdUM0o4OV9ZVnZNR05NRFNQd05qNkJXQVdkSnhvcEYxUXU3dDlabGdQdVMwbWFaSjlaLTZkOHUtWWhBQmwzbktzTlJ6ZnNUczA3VjZzMGk3dW5vUnVNbDdvcmlIVlhNd1FLSzAzLXJwU3BQbnFsS3hYT2NNeWgxbnlMTUx0Ynl5ZFYzT2hFUmFhSmNXVVRGMmVGcXM1LUFFV3JHcGfSAdcBQVVfeXFMUHFlblBLTERfamFib0g1eDRJd3VxRi1RdzlqUDZ6Yi1hb2NveVdKVVdYd0l6X1hidjJCSDNaaHZSbUFwWkE1RDJ2djJXNHNqQzZFbXRyOHdTdEszUUNXRURIaU9FdE90YjlQeDBvc1hjMFFNVl9Ob1ZNN3BabmRuMWFGeVdITnZyRzduUkhqOVdQNll0QkwtMGNYMlZudmRFOW80VWVmUHQ4N2NXOXBzNjI3cUswSVdNZXZYYmtlWFphTDhtbi1QZldiV0Q4VkdCLU5ERmljVFk?oc=5",
    "date": "Thu, 31 Dec 2026 19:15:00 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "NEET PG Cut Off Reduced, Are You Now Eligible? - PW",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFZzA0eHdYdkFXcVVqdTAwUkkwU0N1Nk1laUpOVGJ6TnN2bVpvLTFsZkplQXpmQ2tRR1ZoZThXUzNzRlllUTF0VExpN3hfd0I4S21RSi1XVExBbUhW?oc=5",
+   "date": "Fri, 01 Jan 2027 07:50:20 GMT"
   },
   {
    "exam": "NEET-PG",
@@ -874,7 +879,7 @@
    "date": "Thu, 31 Dec 2026 08:00:00 GMT"
   }
  ],
- "checked": "2027-01-02T05:13+05:30",
+ "checked": "2027-01-02T11:58+05:30",
  "seen": [
   "003766efa3e1",
   "007bb1065d0e",
