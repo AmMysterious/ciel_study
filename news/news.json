@@ -2,6 +2,36 @@
  "items": [
   {
    "exam": "NEET-PG",
+   "title": "PG counselling: VIRTUAL VACANCY ROUND 3 (MD/ MS /DNB) – PG COUNSELLING 2026 dated 02.01.2027.pdf",
+   "date": "2027-01-02",
+   "source": "MCC",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2027/01/20270102644493794.pdf",
+   "id": "b0d8f824e08e",
+   "first_seen": "2027-01-02",
+   "posted": false
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "PG counselling: CLEAR VACANCY ROUND 3 (MD/ MS/ DNB) – PG COUNSELLING 2026 dated 02.01.2027.pdf",
+   "date": "2027-01-02",
+   "source": "MCC",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2027/01/202701021204302945.pdf",
+   "id": "5d831ad89e13",
+   "first_seen": "2027-01-02",
+   "posted": false
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "PG counselling: AIQ & Sate Schedule for Round 3, PG Counselling 2026 dated 02.01.2027",
+   "date": "2027-01-02",
+   "source": "MCC",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2027/01/202701022107088145.pdf",
+   "id": "cf6d37d06055",
+   "first_seen": "2027-01-02",
+   "posted": false
+  },
+  {
+   "exam": "NEET-PG",
    "title": "PG counselling: All India PG Counselling Schedule, Round 3 dated 01.01.2027",
    "date": "2027-01-01",
    "source": "MCC",
@@ -769,67 +799,55 @@
    "id": "09d393bb9b62",
    "first_seen": "2026-11-10",
    "posted": false
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "PG counselling: NEWLY ADDED SEATS ROUND 2 (MD/MS/DNB) – PG COUNSELLING 2026",
-   "date": "2026-11-10",
-   "source": "MCC",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/202611101718716060.pdf",
-   "id": "78eaf968153f",
-   "first_seen": "2026-11-10",
-   "posted": false
-  },
-  {
-   "exam": "NEET-PG",
-   "title": "PG counselling: VIRTUAL VACANCY ROUND 2 (MD/MS/DNB) – PG COUNSELLING 2026",
-   "date": "2026-11-10",
-   "source": "MCC",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3e0f7a4d0ef9b84b83b693bbf3feb8e6e/uploads/2026/11/2026111073855246.pdf",
-   "id": "a1b9b1c6fcb6",
-   "first_seen": "2026-11-10",
-   "posted": false
-  },
-  {
-   "exam": "INI-CET",
-   "title": "List of the qualified candidates in the INICET January 2027 session",
-   "date": "2026-11-07",
-   "source": "AIIMS",
-   "url": "https://www.aiimsexams.ac.in/",
-   "id": "cc0db59b5865",
-   "first_seen": "2026-11-08",
-   "posted": true
   }
  ],
  "sources": {
   "NBEMS": {
    "ok": true,
-   "at": "2027-01-02T11:57+05:30",
+   "at": "2027-01-02T21:49+05:30",
    "found": 194
   },
   "AIIMS": {
    "ok": true,
-   "at": "2027-01-02T11:58+05:30",
+   "at": "2027-01-02T21:49+05:30",
    "found": 0
   },
   "MCC": {
    "ok": true,
-   "at": "2027-01-02T11:58+05:30",
+   "at": "2027-01-02T21:49+05:30",
    "found": 16
   },
   "NMC": {
    "ok": false,
-   "at": "2027-01-02T11:58+05:30",
+   "at": "2027-01-02T21:49+05:30",
    "error": "no What's New rows - page layout changed?",
    "failing_since": "2026-12-31"
   },
   "Medical Dialogues": {
    "ok": true,
-   "at": "2027-01-02T11:58+05:30",
-   "found": 2
+   "at": "2027-01-02T21:49+05:30",
+   "found": 1
   }
  },
  "unconfirmed": [
+  {
+   "exam": "FMGE",
+   "title": "NEET PG 2027 Exam Date: Expected Date, Registration, Admit Card, Result - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUmFUZWVLVU5OVmViN2tNMGxCaTdUUnVvMlpXd2FqTVpFMGpxSjFzYlN6dWY0ZEYwdkF3WDJkZnhwODNsaTJidW9ZWk1yWGY2bDlNdFdBVEtkaEQ1SzY5bndOOWdfU1JPTmlzR3RlbjE?oc=5",
+   "date": "Fri, 01 Jan 2027 03:26:00 GMT"
+  },
+  {
+   "exam": "FMGE",
+   "title": "MCC NEET PG 2026 Round 3 Counselling Revised Seat Matrix OUT: MD/MS and DNB Courses - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXdCX25fczdVeTY1TzVxUXpXa0lXSS1rV2h0dDJtYzJGVkFNMXRPMFVYc0NpTzFSaUt2TEdXenMxWG5GQkJBZjZrWV9sSVRaUVd6X29XNFBzMkZMdHVGcEstRHNleWpqaDhKOUZYbFNiNHJZZk84ZWVxenpGeFh5MjhkTTZEUHgtU3hRQWZWNzJTZnc?oc=5",
+   "date": "Fri, 01 Jan 2027 09:12:00 GMT"
+  },
+  {
+   "exam": "FMGE",
+   "title": "NEET PG Counselling 2026: Round 3 Seat Matrix (Out) - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WZUphRkM0QllDMFJoNEFjaEE2QndpbzVHZXUzbkZKRExSSTVPZGg2VTg5ODN4WVVsRjNKOVBTV0F2LU5JdmQ4M2xkZERCNDVjbGIxMTd3bmpEM1p3UGRmcnZCSGk3aFJabDNHTg?oc=5",
+   "date": "Sat, 02 Jan 2027 07:05:00 GMT"
+  },
   {
    "exam": "NEET-PG",
    "title": "NEET-PG cut-off lowered, again. Why 20,000 PG medical seats have few takers - ThePrint",
@@ -841,6 +859,12 @@
    "title": "NEET PG 2026: Registration and Choice Filling Window Opens - Sakshi Education",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHB3dmhaNWtMRXB2aHVMOEhRdDFuS0NiVnhPeHdKWFI3MHRKcnAwSEQ2TW5EZjhURGoyVm9wRkFuYmdtZFJXbDROR3lheHlJeU05bVJvNmNITGJRVTJ6U05TNVN1QjBsTlhRb0VHYkp6cUEtbDNDSHJXYUwxRkc2T1FHalZscVZLY29DUHZOSURIY25Ga3JVX1lZOUpvMjFtM004Q2RKdW95OG1SS1dVRGlVZl8zbEU?oc=5",
    "date": "Sat, 02 Jan 2027 05:46:05 GMT"
+  },
+  {
+   "exam": "NEET-PG",
+   "title": "MCC opens NEET PG 2026 round 3 registration and choice filling process - FlipItMoney",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3Q0MzZPZEJCempxTldNbGpvZ0RPMk9SQ3pFNFhORmtfbEUtTklLcU5UclBPSno2TzZ4UW5Id2lWRV8wWkpSeVRfSk9wWFp1azExbk9NeGNEdzNLd1dxTmVMX1J1aUdBQktIYkQ5dVJZaXlvcDliODcxLTZBOGFZc3V6QWo2ZnR5WHhwUjhQaE9ITVpVUFNMUWFxTzI4QQ?oc=5",
+   "date": "Sat, 02 Jan 2027 12:49:51 GMT"
   },
   {
    "exam": "NEET-PG",
@@ -862,9 +886,21 @@
   },
   {
    "exam": "NEET-PG",
+   "title": "Resigned your NEET PG seat? You can re-enter Round 3, check registration steps - News9live",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV284dXdNcVk3MjVudUsxU1ZzS2wtWHlEOEtkcDRxMUtWNGtPSWtpaEx6eWw4VUxiczB4SDV0d1JEYk9FSzZ0RHpmTWxIUUZoTkpya3ltalozT3dsSUdNT3l4Y01MZnViU2hFZTFXSzdhd3MwdHhZSHBtR2JYTW9IbEZrSjVEUGNvUmJ3T3hpYkN2d082MElSeHlybUpzUjBCWlIwT016RzZmaXN0bzBnTVBCVlRlckctem03STZxb0VwaEJDdDBEcFRJZXlUd9IB0wFBVV95cUxNSGY3MEpzSzZzckJKOUdnUWsyRUg4bkRQdmxBV3Z3NzF1cE95QlVjamFXaWNSbTFNOFM4Zng2YkF3aW1lZk1JekVvNlRxSHZ6cWhmdGdCb21GeDI0ek4wb0htUUlGOFZrSG44ZHNQT3lrdjZQXzQ1ZTJQRW5WX2JCRGJhTUxlT1ZjVHkyaFdlR1FlalJOajY4T043dWxzVUppcEhaYlBzdl94R1ZaSFlCTmVGN0tsVi0tcnRlb2ZmTnl0SHdBWUllOVlvbHVXcEswUFZJ?oc=5",
+   "date": "Sat, 02 Jan 2027 07:02:25 GMT"
+  },
+  {
+   "exam": "NEET-PG",
    "title": "20,000 PG Seats Vacant: NEET-PG Cut-Off Cut by 10 Points - informeia.com",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hOVJ2SkdHaFRPUjdEX1ZHR3Y0a3E5dk5pTkt0eXMwYkNYYW5tS1h4YlliOHBpUUtWMWxqcU1qWkdYMVFIbEs2OHhLSDhiXzZ6N2pKOFJfNzY?oc=5",
    "date": "Fri, 01 Jan 2027 00:02:01 GMT"
+  },
+  {
+   "exam": "INI-CET",
+   "title": "NEET PG Counselling 2026: Round 3 Seat Matrix (Out) - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WZUphRkM0QllDMFJoNEFjaEE2QndpbzVHZXUzbkZKRExSSTVPZGg2VTg5ODN4WVVsRjNKOVBTV0F2LU5JdmQ4M2xkZERCNDVjbGIxMTd3bmpEM1p3UGRmcnZCSGk3aFJabDNHTg?oc=5",
+   "date": "Sat, 02 Jan 2027 07:05:00 GMT"
   },
   {
    "exam": "INI-CET",
@@ -874,12 +910,18 @@
   },
   {
    "exam": "INI-CET",
-   "title": "NEET PG 2026 Round 3 Counselling: Top 30 MD/MS Colleges With Most Blocked Seats - Careers360",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSXd4TWU4YndmSXdEMWlNSExyUE8wQ1kydWsyUUFMSVVFd2s2X0dsVHZFckhDdVh6S0tndExMOHNDZEdQZldCbGRkeVViX3VFNWtXa3Z4WUYxVEU5U21uWHkxMjVpOVU2TmdCUUZ4V01OTUxrSUd4b3lONEtYSU5LU2xYT3JjVlNDNDQ2VGdLV21PUnk2cDN1ZnBPMllZZVE2SFlXMw?oc=5",
-   "date": "Thu, 31 Dec 2026 08:00:00 GMT"
+   "title": "NEET PG 2027 Exam Date: Expected Date, Registration, Admit Card, Result - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUmFUZWVLVU5OVmViN2tNMGxCaTdUUnVvMlpXd2FqTVpFMGpxSjFzYlN6dWY0ZEYwdkF3WDJkZnhwODNsaTJidW9ZWk1yWGY2bDlNdFdBVEtkaEQ1SzY5bndOOWdfU1JPTmlzR3RlbjE?oc=5",
+   "date": "Sat, 02 Jan 2027 02:26:00 GMT"
+  },
+  {
+   "exam": "INI-CET",
+   "title": "MCC NEET PG 2026 Round 3 Counselling Revised Seat Matrix OUT: MD/MS and DNB Courses - Careers360",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXdCX25fczdVeTY1TzVxUXpXa0lXSS1rV2h0dDJtYzJGVkFNMXRPMFVYc0NpTzFSaUt2TEdXenMxWG5GQkJBZjZrWV9sSVRaUVd6X29XNFBzMkZMdHVGcEstRHNleWpqaDhKOUZYbFNiNHJZZk84ZWVxenpGeFh5MjhkTTZEUHgtU3hRQWZWNzJTZnc?oc=5",
+   "date": "Fri, 01 Jan 2027 09:12:00 GMT"
   }
  ],
- "checked": "2027-01-02T11:58+05:30",
+ "checked": "2027-01-02T21:49+05:30",
  "seen": [
   "003766efa3e1",
   "007bb1065d0e",
@@ -996,6 +1038,7 @@
   "5bc135f39a68",
   "5ceb6d7e734a",
   "5d662baa7d80",
+  "5d831ad89e13",
   "5fcdcbc71a82",
   "5ff3285045d2",
   "60517db2211c",
@@ -1088,6 +1131,7 @@
   "aeae45e81e00",
   "af8c594b5e30",
   "b0610425a12b",
+  "b0d8f824e08e",
   "b0dd06b667b9",
   "b1ec1831eca8",
   "b257d788077e",
@@ -1122,6 +1166,7 @@
   "ceac351d7285",
   "cebc01f61fb1",
   "cece51952d5b",
+  "cf6d37d06055",
   "d001ea213257",
   "d11afa82cd7f",
   "d13047f55bba",
